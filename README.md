@@ -12,6 +12,21 @@ A noncommercial emulator and SDK for the fictional SNES-CD imagined by RySenkari
 |---|---|
 | [![Flight over islands in the SNES-CD demo](docs/claude-demo-flight.png)](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html) | [![Perspective-textured torus in the SNES-CD demo](docs/claude-demo-torus.png)](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html) |
 
+## Hardware specs
+
+These are the emulator's specifications for the fictional console. [Contract v1](contract/CONTRACT.md) defines the exact behavior and timing.
+
+| Component | Specification |
+|---|---|
+| Base console | SNES 65C816, PPU and SPC700, emulated with Snes9x. A LoROM program supervises the add-on. |
+| CD accelerator | Little-endian MIPS I, R3000-compatible, at **21.477 MHz**. The timing model budgets 357,950 cycles per 60 Hz display tick. |
+| Memory | **2 MiB** accelerator RAM, **512 KiB** video memory, **256 KiB** sample RAM and **32 KiB** persistent save RAM per disc identity. |
+| H.A.N.D.S. | Banked **8 KiB** shared cartridge window with mailbox, events and queued DMA. |
+| Video | Double-buffered RGB555 expansion plane at **256 × 224** by default or **320 × 224**, with a composited SNES picture. Hardware commands cover blits, textured triangles and indexed columns and spans. |
+| CD drive | One head shared by data and audio, with modeled seek delays and **300 KiB/s** data transfers. |
+| Audio | **44.1 kHz, 16-bit stereo CD audio** and a separate **16-voice** 8-bit PCM mixer with per-voice volume and pan. |
+| Input | Four controller ports through the SNES multitap. |
+
 ## Play
 
 Download `Freedoom.html` and `freedoom-e1m1.ptscd` from the [release](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/latest). Open the HTML, select the disc file and click **Enable audio**. The browser reads the disc locally. The player shows the movement, fire, use and retry controls. The playable guest includes Freedoom Phase 1's opening map. The disc includes the complete set of musical score lumps from the bundled Freedoom Phase 1 IWAD as stereo CD-audio tracks, including the title cue. See `CD-TRACKS.json` in the release.
