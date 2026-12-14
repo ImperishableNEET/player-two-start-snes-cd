@@ -5,13 +5,11 @@ const context = canvas.getContext('2d');
 const play = document.getElementById('play');
 const pause = document.getElementById('pause');
 const status = document.getElementById('status');
-const poster = document.getElementById('poster');
 const audio = makePlayerAudio();
 let deck, image, pixels, stopped = true, last = 0, elapsed = 0;
 
 play.onclick = async () => {
   play.disabled = true;
-  poster.hidden = false;
   try {
     audio.stopAll();
     await audio.unlock();
@@ -53,7 +51,6 @@ function frame(now) {
       }
       deck.scan(pixels);
       context.putImageData(image, 0, 0);
-      if (deck.flips) poster.hidden = true;
     } catch (error) {
       stopped = true;
       audio.stopAll();

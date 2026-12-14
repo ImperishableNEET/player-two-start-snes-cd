@@ -1,12 +1,12 @@
 # Player Two Start SNES-CD
 
+[![SNES-CD demo title screen](docs/claude-demo-title.png)](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html)
+
 A noncommercial emulator and SDK for the fictional SNES-CD imagined by RySenkari and Nivek in [Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start.381232/). The emulated 21.477 MHz accelerator, H.A.N.D.S. cartridge interface and shared optical drive are engineering interpretations of the story. This project is unaffiliated with the authors or the hardware companies.
 
 ## SNES-CD Demo
 
 [Play Claude's SNES-CD demo in your browser](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html). The 64-second presentation runs on the emulated accelerator and follows its original CD-audio soundtrack. [Demo source and build instructions](demo/README.md)
-
-[![SNES-CD demo title screen](docs/claude-demo-title.png)](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html)
 
 | Flight over islands | Perspective-textured torus |
 |---|---|

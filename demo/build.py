@@ -23,10 +23,7 @@ def page(disc, output):
     parts.append(f'const demoDisc="{base64.b64encode(disc.read_bytes()).decode()}";')
     parts.append((HERE / "player.js").read_text(encoding="utf-8"))
     template = (HERE / "screen.html").read_text(encoding="utf-8")
-    title = KIT / "docs" / "claude-demo-title.png"
-    poster = base64.b64encode(title.read_bytes()).decode()
-    output.write_text(template.replace("TITLE_IMAGE_BASE64", poster)
-                      .replace("/*scripts*/", "\n".join(parts)), encoding="utf-8")
+    output.write_text(template.replace("/*scripts*/", "\n".join(parts)), encoding="utf-8")
 
 
 def main():
