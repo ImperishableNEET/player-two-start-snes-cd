@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Nintendo CD • Player Two Start</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e5e4ec;color:#262239;font:15px 'Segoe UI',sans-serif}
+main{width:min(1160px,94vw);margin:auto;padding:3vh 0}header,footer,.row,nav,.port{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin-bottom:2.3vh}h1{margin:0;font:1000 italic clamp(26px,3.1vw,43px)/1 Arial;letter-spacing:-.075em}h1 i{color:#6444ae}
+small,footer,b,.tag{font: bold 12px Consolas,monospace;letter-spacing:1.3px;text-transform:uppercase}small,footer{color:#67617c}
+.logo{display:grid;grid-template-columns:16px 16px;gap:4px;transform:rotate(-26deg);margin:0 8px}
+.logo i{height:16px;border-radius:50%;background:#6040ad}.logo i:nth-child(even){background:#9785dc}
+section{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:24px}
+#screen{align-self:start;background:#171426;display:flex;align-items:center;justify-content:center;position:relative;border-radius:12px;overflow:hidden;box-shadow:0 5px 16px #261c4920}
+canvas{width:100%;max-height:80vh;aspect-ratio:4/3;image-rendering:pixelated;cursor:pointer}
+#screen:fullscreen canvas{width:min(100vw,133.33vh);max-height:100vh}
+#msg{position:absolute;color:white;background:#18162cee;padding:14px 22px;border-radius:7px;pointer-events:none}
+aside{display:flex;flex-direction:column;gap:15px}
+article{background:#f8f8fc;padding:19px;border-radius:12px;border:1px solid #d3d1e0}
+.disc{width:62px;height:62px;border-radius:50%;background:radial-gradient(circle,transparent 11%,#7665a9 12% 13%,#dfd8fa 14% 23%,transparent 24%),conic-gradient(#afa7cb,#fff,#98dbe7,#dfbbe0,#c1b7df,#fff,#ffdfae,#afa7cb);border:1px solid #aaa0c5;flex-shrink:0}
+h2{margin:2px 0;font-size:23px;letter-spacing:-1px;overflow-wrap:anywhere}
+button,select{border:1px solid #cec9dd;background:#ffffff;color:#302b43;font:600 14px 'Segoe UI';padding:10px 12px;border-radius:7px;cursor:pointer}
+button:hover,select:hover{background:#e6e0ff}button:active{transform:translateY(1px)}
+nav{gap:6px;margin-top:15px}nav>*{flex:1;min-width:0}select{width:100%}
+#start{background:#5a39a4;color:white;width:100%;font-weight:bold;font-size:16px;margin-top:14px;padding:13px}
+#start:hover{background:#704cca}.port{margin-top:11px;font-size:14px}.port span:before,#status:before{content:'';display:inline-block;background:var(--led,#22b58c);width:9px;height:9px;border-radius:50%;margin-right:9px}
+.port.active{font-weight:bold;color:#6740bc}kbd{font: bold 13px Consolas;background:#eae8f4;padding:4px 8px;border-radius:4px}
+p{line-height:1.45;margin:12px 0 0;color:#5a546f;font-size:14px}
+footer{border-top:1px solid #cbc7db;margin-top:20px;padding-top:14px;flex-wrap:wrap}
+#asset-report{white-space:pre-line;font:12px/1.6 Consolas,monospace;margin-top:10px;color:#49425d}
+#swap-status{margin-bottom:8px}
+#stats{font:13px Consolas;line-height:1.7;margin-top:10px;white-space:pre-wrap}
+details{padding:0 5px}summary{cursor:pointer;font-weight:600}a{color:inherit}
+@media(max-width:830px){section{grid-template-columns:1fr;gap:13px}header>small{display:none}main{max-width:640px}aside{gap:10px}article{padding:15px}}
+</style>
+<main><header><div class="row"><div class="logo"><i></i><i></i><i></i><i></i></div><h1>SUPER NINTENDO <i>CD</i></h1></div><small>Player Two Start &nbsp; / &nbsp; Emulator</small></header>
+<section><div id="screen"><canvas height="224" aria-label="Console output"></canvas><div id="msg">Reading disc…</div></div>
+<aside>
+<article><div class="row" style="justify-content:flex-start;gap:17px"><div class="disc"></div><div><small id="status">Disc 01</small><h2 id="title">H.A.N.D.S. Asset Check</h2></div></div>
+<button id="start">▶ &nbsp; Start &nbsp; · &nbsp; Enter</button>
+<nav><button id="pause">Pause</button><button id="reset">Reset</button><button id="full">Expand</button></nav>
+<nav><select aria-label="Disc tray" id="tray"><option>Sunward</option><option>Port Check</option><option>Open disc…</option><option>Eject</option><option>System Check</option><option>Load cartridge…</option><option>Asset Check</option></select><button id="open-disc" type="button">Open disc…</button><button id="sound">Sound on</button></nav>
+<input type="file" hidden accept=".ptscd" id="file"><input type="file" hidden accept=".sfc,.smc" id="cartfile">
+<div id="swap-controls" hidden><p id="swap-status" aria-live="polite"></p><button id="insert-next" hidden>Insert Disc 2</button><button id="swap-file">Swap within disc set…</button>
+<input type="file" hidden accept=".ptscd" id="swap-input"></div>
+<div id="asset-report" hidden></div></article>
+<article><b>Controller ports</b>
+<div class="port" style="--led:#ed4956"><span>Player 1</span><kbd>↑ &nbsp; ↓</kbd></div>
+<div class="port" style="--led:#149e9f"><span>Player 2</span><kbd>W &nbsp; S</kbd></div>
+<div class="port" style="--led:#ebaf21"><span>Player 3</span><kbd>I &nbsp; K</kbd></div>
+<div class="port" style="--led:#9363d1"><span>Player 4</span><kbd>8 &nbsp; 5</kbd></div>
+<p id="help"></p></article>
+<details><summary>Machine monitor</summary><div id="stats"></div><button id="step">Step frame</button><button id="instruction">Step CPU</button><div><label for="bp">Break at PC</label> <input id="bp" placeholder="hex byte address" size="13"></div></details>
+</aside></section>
+<footer><span>H.A.N.D.S. &nbsp; / &nbsp; 2 MiB</span><span>21.477 MHz &nbsp; · &nbsp; NTSC</span><span id="meter"></span></footer></main>
+<script>/*cpu*/
+/*r3000*/
+/*r3000-bus*/
+/*cd-audio*/
+/*machine*/
+/*pts2-host*/
+const images=/*images*/;
+/*snes*/
+/*cartridge-ui*/
+/*drive-ui*/
+/*sample-voice*/
+/*panel*/</script></html>

@@ -1,0 +1,187 @@
+--- a/machine.js	2026-12-14 00:00:46.869081137 -0500
++++ b/machine.js	2026-12-14 00:00:59.956809878 -0500
+@@ -37,7 +37,8 @@
+  hostWrite(address,value){
+   value&=255;
+   if(address>=0x6000&&address<=0x7fff){
+-   this.ram[(this.page<<13)+(address&0x1fff)]=value;
++   const at=(this.page<<13)+(address&0x1fff);
++   if(at<0x80||at>=0x100)this.ram[at]=value;
+    return;
+   }
+   const offset=address-HANDS_HOST_REGS;
+@@ -190,7 +191,7 @@
+   this.host=this.format==='PTS2'?hostFactory(hostROM,this.mem,this.bridge):new Host(hostROM,this.bridge);
+   check(this.host&&typeof this.host.tick==='function'&&this.host.vram instanceof Uint8Array
+    &&this.host.vram.length===65536,'Invalid SNES host');
+-  this.video=new Uint16Array(262144);this.front=0;
++  this.video=new Uint16Array(262144);this.front=0;this.width=W;this.rasterStride=320;this.rasterWidth=320;this.rasterHeight=200;
+   this.pcm=new Uint8Array(262144);this.save=new Uint8Array(32768);
+   this.banks=[this.mem,new Uint8Array(this.video.buffer),this.pcm,this.save,this.host.vram];
+   this.dirty=false;this.flips=0;
+@@ -268,6 +269,15 @@
+    case 15:
+     check(this.format==='PTS2'&&r[4]<=H&&(r[5]<=32767||r[5]===65535),'Invalid PPU composite mode');
+     this.ppuLines=r[4];this.ppuKey=r[5]===65535?-1:r[5];break;
++   case 19:{
++    const [stride,width,height]=r.slice(4,7);
++    check(this.format==='PTS2'&&stride>=1&&stride<=4096&&width>=1&&width<=640&&height>=1&&height<=480&&stride>=width,'Invalid raster target');
++    this.rasterStride=stride;this.rasterWidth=width;this.rasterHeight=height;break;
++   }
++   case 20:
++    check(this.format==='PTS2'&&(r[4]===256||r[4]===320),'Invalid display mode width');
++    if(r[4]!==this.width){this.width=r[4];this.video.fill(0);}
++    break;
+    case 17:this.indexedFrame();break;
+    case 18:this.indexedBatch();break;
+    case 16:
+@@ -490,13 +500,13 @@
+  blit(){
+   const r=this.r,src=r[4],sw=r[5],sh=r[6],x=r[7]|0,y=r[8]|0,w=r[9],h=r[10],flags=r[11];
+   check(sw&&sh&&src+sw*sh*2<=this.mem.length&&w&&h,'Blitter range');
+-  const out=this.video,base=(1-this.front)*W*H;
++  const out=this.video,base=(1-this.front)*this.width*H;
+   let c=1,s=0;
+   if(flags&4){let ang=(r[12]&255)*Math.PI/128;c=Math.cos(ang);s=Math.sin(ang)}
+   const expand=(flags&12)===12,cx=x+w/2,cy=y+h/2;
+   const dx=expand?(Math.abs(c)*w+Math.abs(s)*h)/2:w/2;
+   const dy=expand?(Math.abs(s)*w+Math.abs(c)*h)/2:h/2;
+-  const left=Math.max(0,Math.floor(cx-dx)),right=Math.min(W,Math.ceil(cx+dx));
++  const left=Math.max(0,Math.floor(cx-dx)),right=Math.min(this.width,Math.ceil(cx+dx));
+   const top=Math.max(0,Math.floor(cy-dy)),bottom=Math.min(H,Math.ceil(cy+dy));
+   for(let j=top;j<bottom;j++){
+    for(let i=left;i<right;i++){
+@@ -507,19 +517,19 @@
+     if(a<0||a>=sw||b<0||b>=sh)continue;
+     if(flags&2)a=sw-1-a;
+     let p=this.dv.getUint16(src+2*(b*sw+a),true);
+-    if(!(flags&1)||p!==32768)out[base+j*W+i]=p&32767;
++    if(!(flags&1)||p!==32768)out[base+j*this.width+i]=p&32767;
+    }
+   }
+-  this.cost+=expand?Math.max(0,right-left)*Math.max(0,bottom-top)*2:Math.min(w,W)*Math.min(h,H)*2;
++  this.cost+=expand?Math.max(0,right-left)*Math.max(0,bottom-top)*2:Math.min(w,this.width)*Math.min(h,H)*2;
+  }
+  triangle(){
+   const [a,b,c,d,e,f,color]=new Int32Array(this.r.buffer,16,7);
+   const edge=(x,y,i,j,u,v)=>(u-x)*(j-y)-(v-y)*(i-x);
+   let sign=Math.sign(edge(a,b,c,d,e,f));if(!sign)return;
+   for(let y=Math.max(0,Math.min(b,d,f));y<=Math.min(H-1,Math.max(b,d,f));y++)
+-   for(let x=Math.max(0,Math.min(a,c,e));x<=Math.min(W-1,Math.max(a,c,e));x++){
++   for(let x=Math.max(0,Math.min(a,c,e));x<=Math.min(this.width-1,Math.max(a,c,e));x++){
+     if(edge(a,b,c,d,x,y)*sign>=0&&edge(c,d,e,f,x,y)*sign>=0&&edge(e,f,a,b,x,y)*sign>=0)
+-     this.video[(1-this.front)*W*H+y*W+x]=color&32767;
++     this.video[(1-this.front)*this.width*H+y*this.width+x]=color&32767;
+     this.cost+=2;
+    }
+  }
+@@ -531,19 +541,22 @@
+   const jobs=[];
+   for(let entry=0;entry<count;entry++){
+    const offset=list+entry*descriptorSize;
+-   const [mode,dst,source,palette,length,u,v,du,dv]=
+-    Array.from({length:9},(_,word)=>this.dv.getUint32(offset+4*word,true));
+-   const stride=mode===0?320:1;
+-   const textureSize=mode===0?128:4096;
+-   check(mode<=1&&length>0&&length<=(mode===0?200:320)&&
++   const [word,dst,source,palette,length,u,v,du,dv]=
++    Array.from({length:9},(_,w)=>this.dv.getUint32(offset+4*w,true));
++   const mode=word&255,logU=(word>>>8)&15,logV=(word>>>12)&15;
++   check(mode<=1&&(word>>>16)===0&&logU<=10&&logV<=10&&(mode===1||logV===0),'Indexed raster operand range: mode');
++   const uBits=logU||(mode===0?7:6),vBits=mode===0?0:(logV||6);
++   const stride=mode===0?this.rasterStride:1;
++   const textureSize=1<<(uBits+vBits);
++   check(length>0&&length<=(mode===0?this.rasterHeight:this.rasterWidth)&&
+     dst+(length-1)*stride<this.mem.length&&source+textureSize<=this.mem.length&&
+     palette+256<=this.mem.length,'Indexed raster operand range');
+-   jobs.push({mode,dst,source,palette,length,u,v,du,dv,stride});
++   jobs.push({mode,dst,source,palette,length,u,v,du,dv,stride,uMask:(1<<uBits)-1,vMask:(1<<vBits)-1,uBits});
+   }
+   for(const job of jobs){
+    let {dst,u,v}=job;
+    for(let pixel=0;pixel<job.length;pixel++){
+-    const texel=job.mode===0?(u>>>16)&127:((v>>>10)&4032)|((u>>>16)&63);
++    const texel=job.mode===0?(u>>>16)&job.uMask:(((v>>>16)&job.vMask)<<job.uBits)|((u>>>16)&job.uMask);
+     this.mem[dst]=this.mem[job.palette+this.mem[job.source+texel]];
+     dst+=job.stride;
+     u=(u+job.du)>>>0;
+@@ -561,12 +574,12 @@
+    const at=palette+3*i;
+    lookup[i]=(this.mem[at]>>3)|((this.mem[at+1]>>3)<<5)|((this.mem[at+2]>>3)<<10);
+   }
+-  const base=(1-this.front)*W*H;
++  const base=(1-this.front)*this.width*H;
+   for(let y=0;y<H;y++){
+    const row=source+Math.floor(y*height/H)*width;
+-   for(let x=0;x<W;x++)this.video[base+y*W+x]=lookup[this.mem[row+Math.floor(x*width/W)]];
++   for(let x=0;x<this.width;x++)this.video[base+y*this.width+x]=lookup[this.mem[row+Math.floor(x*width/this.width)]];
+   }
+-  this.cost+=2*W*H+768;
++  this.cost+=2*this.width*H+768;
+  }
+  texturedTriangle(){
+   const [descriptor,texture,width,height,flags]=this.r.slice(4,9);
+@@ -589,10 +602,10 @@
+   const includesEdge=(p,q)=>sign*(q.y-p.y)<0||(p.y===q.y&&sign*(q.x-p.x)>0);
+   const includeA=includesEdge(b,c),includeB=includesEdge(c,a),includeC=includesEdge(a,b);
+   const left=Math.max(0,Math.floor(Math.min(a.x,b.x,c.x)));
+-  const right=Math.min(W,Math.ceil(Math.max(a.x,b.x,c.x)));
++  const right=Math.min(this.width,Math.ceil(Math.max(a.x,b.x,c.x)));
+   const top=Math.max(0,Math.floor(Math.min(a.y,b.y,c.y)));
+   const bottom=Math.min(H,Math.ceil(Math.max(a.y,b.y,c.y)));
+-  const base=(1-this.front)*W*H;
++  const base=(1-this.front)*this.width*H;
+   for(let y=top;y<bottom;y++){
+    for(let x=left;x<right;x++){
+     const wa=sign*edge(b,c,x+.5,y+.5),wb=sign*edge(c,a,x+.5,y+.5),wc=sign*edge(a,b,x+.5,y+.5);
+@@ -602,7 +615,7 @@
+     const v=Math.floor((wa*a.v+wb*b.v+wc*c.v)/depth);
+     const sx=Math.max(0,Math.min(width-1,u)),sy=Math.max(0,Math.min(height-1,v));
+     const color=this.dv.getUint16(texture+2*(sy*width+sx),true);
+-    if(!colorKey||color!==0x8000)this.video[base+y*W+x]=color&32767;
++    if(!colorKey||color!==0x8000)this.video[base+y*this.width+x]=color&32767;
+    }
+   }
+   this.cost+=Math.max(0,right-left)*Math.max(0,bottom-top)*(perspective?6:4);
+@@ -614,11 +627,11 @@
+     ?new Uint32Array(frame.pixels.buffer,frame.pixels.byteOffset,frame.width*frame.height):null;
+    for(let y=0;y<H;y++){
+     const ppuRow=ppu?(y*frame.height/H|0)*frame.width:0;
+-    for(let x=0;x<W;x++){
+-     const i=y*W+x;
+-     let p=rgb[this.video[this.front*W*H+i]];
++    for(let x=0;x<this.width;x++){
++     const i=y*this.width+x;
++     let p=rgb[this.video[this.front*this.width*H+i]];
+      if(ppu&&y<this.ppuLines){
+-      const pixel=ppu[ppuRow+(x*frame.width/W|0)];
++      const pixel=ppu[ppuRow+(x*frame.width/this.width|0)];
+       const color=((pixel>>3)&31)|((pixel>>6)&992)|((pixel>>9)&31744);
+       if(color!==this.ppuKey)p=pixel;
+      }
+--- a/pts2-host.js	2026-12-14 00:00:46.870563541 -0500
++++ b/pts2-host.js	2026-12-14 00:00:59.957458260 -0500
+@@ -39,6 +39,9 @@
+  memory[HANDS_PAGE_REQUEST] = memory[HANDS_PAGE_ACTIVE] = bridge.page;
+ }
+ 
++const VECTOR_START = 0x80, VECTOR_END = 0x100;
++function keepVector(memory, saved) { memory.set(saved, VECTOR_START); }
++
+ function createLatchedHost(base, banked = false) {
+  if (base.sram().length !== SHARED_PAGE_BYTES) throw Error('The supervisor ROM must provide an 8 KiB work window');
+  base.setMultitap(true);
+@@ -47,11 +50,13 @@
+   sampleRate: base.sampleRate,
+   tick(pads) {
+    const shared = memory.subarray(0, SHARED_PAGE_BYTES);
++   const vector = memory.slice(VECTOR_START, VECTOR_END);
+    if (banked) openHandsWindow(base.sram(), memory, bridge);
+    else base.sram().set(shared);
+    base.tick(pads);
+    if (banked) closeHandsWindow(base.sram(), memory, bridge);
+    else shared.set(base.sram());
++   keepVector(memory, vector);
+   },
+   video: () => base.video(),
+   audio: () => base.audio()
