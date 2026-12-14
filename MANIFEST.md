@@ -136,6 +136,18 @@ Only these files enter the public source history.
 | `test-drive.cjs` | Emulator source, original demo source, notice, test or project documentation |
 | `test-r3000.cjs` | Emulator source, original demo source, notice, test or project documentation |
 | `test.cjs` | Emulator source, original demo source, notice, test or project documentation |
+| `demo/LICENSE-fonts.txt` | Claude demo source, dependency notice, or original demo capture |
+| `demo/README.md` | Claude demo source, dependency notice, or original demo capture |
+| `demo/build.py` | Claude demo source, dependency notice, or original demo capture |
+| `demo/player.js` | Claude demo source, dependency notice, or original demo capture |
+| `demo/screen.html` | Claude demo source, dependency notice, or original demo capture |
+| `demo/src/demo.c` | Claude demo source, dependency notice, or original demo capture |
+| `demo/tools/assets.py` | Claude demo source, dependency notice, or original demo capture |
+| `demo/tools/music.py` | Claude demo source, dependency notice, or original demo capture |
+| `demo/tools/run.cjs` | Claude demo source, dependency notice, or original demo capture |
+| `demo/tools/topng.py` | Claude demo source, dependency notice, or original demo capture |
+| `docs/claude-demo-flight.png` | Claude demo source, dependency notice, or original demo capture |
+| `docs/claude-demo-torus.png` | Claude demo source, dependency notice, or original demo capture |
 
 ## Release files
 
@@ -144,11 +156,21 @@ Only these files enter the public source history.
 | `freedoom-e1m1.ptscd` | The GPL-2.0 Freedoom demo disc, with its 41 FM CD audio tracks |
 | `Freedoom.html` | Playable local-disc browser page |
 | `SNES-CD.html` | Emulator page with original hardware demos |
+| `Demo.html` | Self-contained original Claude demo player |
+| `snes-cd-demo.ptscd` | Original demo disc with procedurally generated assets and audio |
 | `CD-TRACKS.json` | Complete score-to-CD-track mapping |
 | `RELEASE-NOTICES.zip` | MIT, GPL-2.0, Freedoom and Snes9x notices accompanying the binaries |
 | `SHA256SUMS.txt` | Hashes of the release downloads |
 
 Freedoom Phase 1 was verified byte-for-byte against the official [Freedoom 0.13.0 release](https://github.com/freedoom/freedoom/releases/tag/v0.13.0). The source archive contains upstream engine and OPL sources and omits upstream site graphics. The Snes9x WASM and loader came from the pinned upstream release described in its notice.
+
+## GitHub Pages files
+
+| File | Reason |
+|---|---|
+| `index.html` | The same Freedoom browser player as the `Freedoom.html` release file |
+| `demo.html` | The same self-contained Claude demo as the `Demo.html` release file |
+| `.nojekyll` | Serve the two generated pages directly |
 
 ## Excluded files
 
