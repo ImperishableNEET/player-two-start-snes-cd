@@ -147,6 +147,7 @@ Only these files enter the public source history.
 | `demo/tools/run.cjs` | Claude demo source, dependency notice, or original demo capture |
 | `demo/tools/topng.py` | Claude demo source, dependency notice, or original demo capture |
 | `docs/claude-demo-flight.png` | Claude demo source, dependency notice, or original demo capture |
+| `docs/claude-demo-title.png` | Fully revealed title frame shown before playback |
 | `docs/claude-demo-torus.png` | Claude demo source, dependency notice, or original demo capture |
 
 ## Release files

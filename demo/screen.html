@@ -8,6 +8,8 @@
 :root{color-scheme:dark;font:16px system-ui;background:#0c1018;color:#eef1f6}
 main{max-width:850px;margin:30px auto;padding:0 16px}h1{margin:.25em 0}
 canvas{display:block;width:100%;aspect-ratio:4/3;background:#000;image-rendering:pixelated}
+.display{position:relative}
+#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;image-rendering:pixelated}
 nav{display:flex;gap:.6rem;margin:1rem 0}
 button{font:inherit;padding:.55rem .9rem}
 a{color:#b5d7ff}
@@ -16,7 +18,10 @@ a{color:#b5d7ff}
 <body><main>
 <h1>SNES-CD Demo</h1>
 <p>A 64-second presentation made with Claude for <em>Player Two Start</em>.</p>
+<div class="display">
 <canvas width="320" height="224" aria-label="SNES-CD demo output"></canvas>
+<img id="poster" src="data:image/png;base64,TITLE_IMAGE_BASE64" alt="SNES-CD. The CD add-on that never shipped. 1992, 21.477 MHz, CD-quality sound.">
+</div>
 <nav><button id="play">Play with audio</button><button id="pause" disabled>Pause</button></nav>
 <p id="status" role="status"></p>
 <p><a href="https://github.com/ImperishableNEET/player-two-start-snes-cd/tree/main/demo">Demo source and build instructions</a></p>
