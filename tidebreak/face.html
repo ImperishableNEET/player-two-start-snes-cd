@@ -1,0 +1,21 @@
+<style>
+body{background:#080b18;color:#eef5ff;font:14px monospace}
+main{width:min(94vw,92vh,960px);padding:1vh 0}
+header{align-items:end;border-bottom:2px solid #33435e;padding-bottom:10px;margin-bottom:12px}
+h1{color:#ffbc68;letter-spacing:-.055em;font-size:clamp(26px,5vh,50px)}
+h1 i,small,#meter{color:#6ef8f4}
+#screen{border:0;border-radius:0;padding:0;background:black;display:block}
+canvas{display:block;width:100%;height:auto;aspect-ratio:4/3;max-height:75vh}
+nav{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap}
+button,#start{background:#1a253e;color:#d5eeff;border:0;border-radius:0;font:700 13px monospace;padding:9px 13px;flex:1;width:auto;margin:0}
+#start{background:#68eee8;color:#091122;flex:2}
+button:hover,#start:hover{background:#ffc475;color:black}
+footer{color:#97a9ca;font:12px monospace;padding:0;border:0}
+p{line-height:1.55;margin:6px 0}b{color:#ffc475}
+</style>
+<main><header><h1>TIDE<i>BREAK</i></h1><small>OFFSHORE DIVISION &nbsp; / &nbsp; SNES-CD</small></header>
+<div id="screen"><canvas height="224"></canvas><div id="msg">Reading disc…</div></div>
+<nav><button id="start">▶ START + AUDIO</button><button id="pause">Pause</button><button id="reset">Reset</button><button id="sound">Sound on</button><button id="full">Expand</button></nav>
+<p><b>W S</b> move &nbsp; <b>← →</b> turn &nbsp; <b>A D</b> strafe &nbsp; <b>SPACE</b> fire &nbsp; <b>E</b> jump</p>
+<footer><span id="help"></span><span id="meter"></span></footer>
+<div hidden id="hidden"></div></main>

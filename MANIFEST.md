@@ -149,6 +149,14 @@ Only these files enter the public source history.
 | `docs/claude-demo-flight.png` | Claude demo source, dependency notice, or original demo capture |
 | `docs/claude-demo-title.png` | Fully revealed title frame used as the README cover |
 | `docs/claude-demo-torus.png` | Claude demo source, dependency notice, or original demo capture |
+| `docs/tidebreak.gif` | Short gameplay preview |
+| `tidebreak/README.md` | Controls and build guide |
+| `tidebreak/face.html` | Browser shell |
+| `tidebreak/forge.py` | Asset creation and disc builder |
+| `tidebreak/tide.c` | R3000 guest |
+| `tidebreak/record.py` | Replay capture and stereo mix |
+| `tidebreak/tour.py` | Automated route checks |
+| `tidebreak/check.py` | Browser smoke test |
 
 ## Release files
 
@@ -165,13 +173,23 @@ Only these files enter the public source history.
 
 Freedoom Phase 1 was verified byte-for-byte against the official [Freedoom 0.13.0 release](https://github.com/freedoom/freedoom/releases/tag/v0.13.0). The source archive contains upstream engine and OPL sources and omits upstream site graphics. The Snes9x WASM and loader came from the pinned upstream release described in its notice.
 
+### Tidebreak v0.2.0
+
+| File | Reason |
+|---|---|
+| Tidebreak.html | Offline emulator with the game embedded |
+| Tidebreak.ptscd | Standalone disc with original audio |
+| Tidebreak.mp4 | Gameplay capture |
+| SHA256SUMS.txt | Integrity checks for all three downloads |
+
 ## GitHub Pages files
 
 | File | Reason |
 |---|---|
 | `index.html` | The same Freedoom browser player as the `Freedoom.html` release file |
 | `demo.html` | The same self-contained Claude demo as the `Demo.html` release file |
-| `.nojekyll` | Serve the two generated pages directly |
+| `.nojekyll` | Serve generated pages directly |
+| tidebreak.html | Identical to the Tidebreak offline player |
 
 ## Excluded files
 

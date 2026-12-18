@@ -4,6 +4,16 @@
 
 A noncommercial emulator and SDK for the fictional SNES-CD imagined by RySenkari and Nivek in [Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start.381232/). The emulated 21.477 MHz accelerator, H.A.N.D.S. cartridge interface and shared optical drive are engineering interpretations of the story. This project is unaffiliated with the authors or the hardware companies.
 
+## Tidebreak · Offshore Division
+
+[**Play in your browser**](https://imperishableneet.github.io/player-two-start-snes-cd/tidebreak.html) · [Gameplay video](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.2.0/Tidebreak.mp4) · [Disc](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.2.0/Tidebreak.ptscd) · [Offline player](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.2.0/Tidebreak.html) · [Source and build guide](tidebreak/)
+
+[![Tidebreak moving from the flooded channel to the upper walkway](docs/tidebreak.gif)](https://imperishableneet.github.io/player-two-start-snes-cd/tidebreak.html)
+
+Climb the hazard-striped steps to cross the bridge or wade underneath it. Destroy five sentries to open the eastern floodgate. The R3000 casts the rays and the indexed raster hardware draws the walls, water and reflections.
+
+Click **Start + Audio**. Use **W/S** to move, **←/→** to turn, **A/D** to strafe, **Space** to fire and **E** to jump.
+
 ## SNES-CD Demo
 
 [Play Claude's SNES-CD demo in your browser](https://imperishableneet.github.io/player-two-start-snes-cd/demo.html). The 64-second presentation runs on the emulated accelerator and follows its original CD-audio soundtrack. [Demo source and build instructions](demo/README.md)
@@ -29,7 +39,7 @@ These are the emulator's specifications for the fictional console. [Contract v1]
 
 ## Play
 
-Download `Freedoom.html` and `freedoom-e1m1.ptscd` from the [release](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/latest). Open the HTML, select the disc file and click **Enable audio**. The browser reads the disc locally. The player shows the movement, fire, use and retry controls. The playable guest includes Freedoom Phase 1's opening map. The disc includes the complete set of musical score lumps from the bundled Freedoom Phase 1 IWAD as stereo CD-audio tracks, including the title cue. See `CD-TRACKS.json` in the release.
+Download `Freedoom.html` and `freedoom-e1m1.ptscd` from the [release](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.1.0). Open the HTML, select the disc file and click **Enable audio**. The browser reads the disc locally. The player shows the movement, fire, use and retry controls. The playable guest includes Freedoom Phase 1's opening map. The disc includes the complete set of musical score lumps from the bundled Freedoom Phase 1 IWAD as stereo CD-audio tracks, including the title cue. See `CD-TRACKS.json` in the release.
 
 The CD music is FM-synthesized from Freedoom's own scores and GENMIDI instruments. No sampled instrument bank or commercial music recordings are used. The disc is about 1.18 GB because the emulated drive reads uncompressed PCM. Use a desktop browser with sufficient free memory.
 

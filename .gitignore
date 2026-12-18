@@ -9,3 +9,9 @@ __pycache__/
 /Preview.png
 /Asset Check.png
 /System Check.png
+
+/tidebreak/*.pcm
+/tidebreak/*.mp4
+/tidebreak/*.png
+/tidebreak/tables.h
+/tidebreak/Play Tidebreak.html
