@@ -1,0 +1,3 @@
+[submodule "doom-check"]
+	path = doom-check
+	url = https://github.com/ImperishableNEET/snes-cd-doom.git

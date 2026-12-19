@@ -5,6 +5,7 @@ A 64-second demo made with Claude for Player Two Start. Its five scenes run on t
 Rebuild with Python, Pillow, NumPy, SciPy, Zig 0.13, and the DejaVu 2.37 TTF fonts. Pass the directory with the TTF files.
 
 ```sh
+git submodule update --init doom-check
 python -m pip install Pillow numpy scipy
 python demo/build.py --fonts path/to/dejavu/ttf
 ```

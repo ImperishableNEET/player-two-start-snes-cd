@@ -39,13 +39,28 @@ These are the emulator's specifications for the fictional console. [Contract v1]
 | Audio | **44.1 kHz, 16-bit stereo CD audio** and a separate **16-voice** 8-bit PCM mixer with per-voice volume and pan. |
 | Input | Four controller ports through the SNES multitap. |
 
-## Play
+## SNES-CD Doom
+
+[**Doom has its own repository**](https://github.com/ImperishableNEET/snes-cd-doom) for the GPL guest, disc builder, Freedoom demo, test fixtures and port issues. This kit pins a tested commit as the **doom-check** submodule. The emulator, SDK, Tidebreak and frozen Contract v1 stay here. Existing releases still contain their original sources.
+
 
 Download `Freedoom.html` and `freedoom-e1m1.ptscd` from the [release](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.3.0). Open the HTML, select the disc file and click **Enable audio**. The browser reads the disc locally. The player shows the movement, fire, use and retry controls. The playable guest includes Freedoom Phase 1's opening map. The disc includes the complete set of musical score lumps from the bundled Freedoom Phase 1 IWAD as stereo CD-audio tracks, including the title cue. See `CD-TRACKS.json` in the release.
 
 The CD music is FM-synthesized from Freedoom's own scores and GENMIDI instruments. No sampled instrument bank or commercial music recordings are used. The disc is about 1.18 GB because the emulated drive reads uncompressed PCM. Use a desktop browser with sufficient free memory.
 
 ## Build
+
+Clone with submodules for the Doom fixtures, Freedoom and the presentation demo’s shared audio code. Existing checkouts can run the second command after pulling. GitHub source ZIPs omit submodule contents.
+
+~~~sh
+git clone --recurse-submodules https://github.com/ImperishableNEET/player-two-start-snes-cd.git
+~~~
+
+From the repository root:
+
+~~~sh
+git submodule update --init --recursive
+~~~
 
 Use Python 3.10 or newer, Node.js, Zig 0.13 and, for the emulator demo art builder, Pillow 10.1 or newer and NumPy. Put `zig` on PATH or set `ZIG` to the executable.
 
@@ -61,4 +76,4 @@ The first build generates the emulator shell and original demo discs. The second
 
 ## Licences
 
-The emulator and original standalone tools retain the [MIT notice](LICENSE-N32). The Doom port, corresponding engine source and discs containing that engine are distributed under [GPL-2.0](doom-check/COPYING). [Freedoom's licence](doom-check/vendor/freedoom/COPYING.txt) and credit files accompany its assets, scores and FM render. The independent SNES cartridge runtime uses the unchanged Snes9x WASM build under its [noncommercial redistribution licence](snes-vendor/LICENSE). See [the core provenance and notices](snes-vendor/README.md) and [the manifest](MANIFEST.md).
+The emulator and original standalone tools retain the [MIT notice](LICENSE-N32). The Doom port, corresponding engine source and discs containing that engine are distributed under [GPL-2.0](https://github.com/ImperishableNEET/snes-cd-doom/blob/940f0800f3ee8cc77d3745d9ea3e9659771b5098/COPYING). [Freedoom's licence](https://github.com/ImperishableNEET/snes-cd-doom/blob/940f0800f3ee8cc77d3745d9ea3e9659771b5098/vendor/freedoom/COPYING.txt) and credit files accompany its assets, scores and FM render. The independent SNES cartridge runtime uses the unchanged Snes9x WASM build under its [noncommercial redistribution licence](snes-vendor/LICENSE). See [the core provenance and notices](snes-vendor/README.md) and [the manifest](MANIFEST.md).

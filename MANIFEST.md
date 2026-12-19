@@ -1,5 +1,9 @@
 # Release manifest
 
+## Repository split after v0.3.0
+
+The doom-check entries below are now supplied by the [pinned Doom submodule](https://github.com/ImperishableNEET/snes-cd-doom/tree/940f0800f3ee8cc77d3745d9ea3e9659771b5098). The .gitmodules file records the URL. The original release manifests and downloads remain valid. The submodule adds its own README.md, .gitattributes, .gitignore, build_freedoom.py and run.py for standalone use. The parent build_freedoom.py remains the integrated kit entry point.
+
 ## Repository files
 
 Only these files enter the public source history.

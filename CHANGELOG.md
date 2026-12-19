@@ -1,3 +1,7 @@
+# After v0.3.0 · Doom repository split
+
+[SNES-CD Doom](https://github.com/ImperishableNEET/snes-cd-doom) now owns the guest, renderer, disc builder, public Freedoom content and replay fixtures. The console pins the port at its original path so the hardware tests continue to use the same files. Run **git submodule update --init --recursive** after pulling. The move changes source distribution only. Hardware, timings and Contract v1 remain unchanged.
+
 # v0.3.0 · Tidebreak and the indexed sprite renderer
 
 Changes since [v0.2.0](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.2.0). The [release files](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.3.0) contain the new Tidebreak player and disc, a rebuilt Freedoom opening level with its full FM-rendered soundtrack, track index, notices and SHA-256 checksums. The console, Claude demo and SDK remain available from [v0.1.0](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.1.0). The README video shows the earlier v0.2.0 build.
@@ -26,7 +30,7 @@ These are successive experiments after the first strip rewrite, **not** a direct
 
 ## Freedoom and Doom engine
 
-The public build now applies [direct opaque sprite submission](doom-check/opaque_sprite.py) after the accelerator transform when campaign stability is enabled. Each sprite column reads its original patch posts, computes the clip bounds once and emits command 18 jobs directly. This preserves sampling origin, clipping, colormap, order and the existing 128-entry queue. Fuzz, translated columns, low detail and masked walls retain their old paths.
+The public build now applies [direct opaque sprite submission](https://github.com/ImperishableNEET/snes-cd-doom/blob/940f0800f3ee8cc77d3745d9ea3e9659771b5098/opaque_sprite.py) after the accelerator transform when campaign stability is enabled. Each sprite column reads its original patch posts, computes the clip bounds once and emits command 18 jobs directly. This preserves sampling origin, clipping, colormap, order and the existing 128-entry queue. Fuzz, translated columns, low detail and masked walls retain their old paths.
 
 The public disc contains Freedoom Phase 1 E1M1. Use the file picker with the extracted disc and enable sound. The full score set uses Freedoom GENMIDI instruments and FM synthesis, with no external sample bank. The soundtrack accounts for most of the download. The map-specific retail experiments below are documented for engineering context only.
 
