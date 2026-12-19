@@ -1,0 +1,6362 @@
+[
+ {
+  "stage": "fireEast",
+  "frame": 0,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   5,
+   0,
+   328,
+   0,
+   31
+  ],
+  "hash": "ff06b774e27d2d1541cc5b9116ce60a46182f3aba564af38ead0cc067cb3049c",
+  "cpu": 1209763,
+  "raster": 481336,
+  "div": 5978
+ },
+ {
+  "stage": "fireEast",
+  "frame": 1,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   4,
+   0,
+   328,
+   0,
+   30
+  ],
+  "hash": "7bf61af27be51af063469ba3affac54023ca61860e4c56d2b67ee5dafefd1311",
+  "cpu": 782619,
+  "raster": 477684,
+  "div": 5974
+ },
+ {
+  "stage": "fireEast",
+  "frame": 2,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   4,
+   0,
+   328,
+   0,
+   30
+  ],
+  "hash": "f1fe50c1a005437e44227fe2fe96d9cf38aa0d18e9f666f76c9bdd35161eb36b",
+  "cpu": 776501,
+  "raster": 479712,
+  "div": 5974
+ },
+ {
+  "stage": "fireEast",
+  "frame": 3,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   3,
+   0,
+   328,
+   0,
+   14
+  ],
+  "hash": "283415003cdefd6002cd7923764bdbebe8f1e721240afb93f5a3c33dd24b1d84",
+  "cpu": 775590,
+  "raster": 477424,
+  "div": 5970
+ },
+ {
+  "stage": "fireEast",
+  "frame": 4,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   3,
+   0,
+   316,
+   0,
+   14
+  ],
+  "hash": "6ed2b37403f5775e6550648cfa886d85f818b07a96098eea7b05ab8bdfa0ac8a",
+  "cpu": 769233,
+  "raster": 479480,
+  "div": 5970
+ },
+ {
+  "stage": "fireEast",
+  "frame": 5,
+  "pad": 1,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   3,
+   0,
+   300,
+   0,
+   14
+  ],
+  "hash": "3654a3ee20d8de338f3fc9eaa50b732722d173ecf90db9b30b74931ef82b498f",
+  "cpu": 775670,
+  "raster": 477460,
+  "div": 5970
+ },
+ {
+  "stage": "south",
+  "frame": 6,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   8,
+   3,
+   0,
+   284,
+   0,
+   14
+  ],
+  "hash": "646c1907896ddae2817d05bebf4f0c5bdbd0b4c6c00014d0b08cba1903682211",
+  "cpu": 777590,
+  "raster": 484476,
+  "div": 6060
+ },
+ {
+  "stage": "south",
+  "frame": 7,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   16,
+   3,
+   0,
+   267,
+   0,
+   14
+  ],
+  "hash": "a2b0a5480daf36f9c8f72e6a4db57ba5454acb244d1ad7319aa7cebe8b3ca9c3",
+  "cpu": 799852,
+  "raster": 487964,
+  "div": 6218
+ },
+ {
+  "stage": "south",
+  "frame": 8,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   24,
+   3,
+   0,
+   250,
+   0,
+   14
+  ],
+  "hash": "bee6548e81aff1847e1a34f1a0760e7b77cf41ca94856b0b79e0be35fb0d4eca",
+  "cpu": 802751,
+  "raster": 496484,
+  "div": 6369
+ },
+ {
+  "stage": "south",
+  "frame": 9,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   32,
+   3,
+   0,
+   232,
+   0,
+   14
+  ],
+  "hash": "90f430298796d8aa9378ab4b463ae6fed3a64a2d0a919354f10208905aacfa34",
+  "cpu": 819614,
+  "raster": 500932,
+  "div": 6484
+ },
+ {
+  "stage": "south",
+  "frame": 10,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   40,
+   3,
+   0,
+   213,
+   0,
+   14
+  ],
+  "hash": "9d06811fee82f9d4b71db6373f29b6e9cb605f875035eae580094707028564f8",
+  "cpu": 810705,
+  "raster": 508464,
+  "div": 6483
+ },
+ {
+  "stage": "south",
+  "frame": 11,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   48,
+   2,
+   0,
+   195,
+   0,
+   10
+  ],
+  "hash": "48bd9aa105cfaec1d1db00f48910771ce41eb9b909f31f1e226c92cf48ff1a8d",
+  "cpu": 798269,
+  "raster": 505352,
+  "div": 6325
+ },
+ {
+  "stage": "south",
+  "frame": 12,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   56,
+   2,
+   0,
+   176,
+   0,
+   10
+  ],
+  "hash": "b0ab7faf0242c79c1e2e22c83d2918361ce3ace753a67606fed6e569f634d345",
+  "cpu": 777371,
+  "raster": 501220,
+  "div": 6171
+ },
+ {
+  "stage": "south",
+  "frame": 13,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   64,
+   2,
+   0,
+   157,
+   0,
+   10
+  ],
+  "hash": "d57e31d52fe85453b1710f5a9e319f251083407705d951715c29197479c3fb4d",
+  "cpu": 771273,
+  "raster": 499168,
+  "div": 6000
+ },
+ {
+  "stage": "south",
+  "frame": 14,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   72,
+   2,
+   0,
+   138,
+   0,
+   10
+  ],
+  "hash": "c6fd7888495f1c5f47b6afe8cd3381c60b3bcf2148e4fcc9fb0737f2c22c995e",
+  "cpu": 755922,
+  "raster": 499308,
+  "div": 5880
+ },
+ {
+  "stage": "south",
+  "frame": 15,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   80,
+   2,
+   0,
+   120,
+   0,
+   10
+  ],
+  "hash": "2a36b2bf17a955572463b071ea2da8b034c8796c21fb2678b64daf721693c102",
+  "cpu": 762950,
+  "raster": 497708,
+  "div": 5870
+ },
+ {
+  "stage": "south",
+  "frame": 16,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   88,
+   2,
+   0,
+   101,
+   0,
+   10
+  ],
+  "hash": "e70828fc13cfebebc1df1a131a509b2dcc243d9115c78f8052fe81b02ba155cb",
+  "cpu": 749763,
+  "raster": 498240,
+  "div": 5845
+ },
+ {
+  "stage": "south",
+  "frame": 17,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   96,
+   2,
+   0,
+   83,
+   0,
+   10
+  ],
+  "hash": "10d9e29680886d6e4a6edfb9a567747729841c5ff6abb731215e11a2f0722d92",
+  "cpu": 750459,
+  "raster": 491936,
+  "div": 5787
+ },
+ {
+  "stage": "south",
+  "frame": 18,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   104,
+   2,
+   0,
+   66,
+   0,
+   10
+  ],
+  "hash": "2e2f7a64cd5bda2dd4d7e92bad85ced96221153f08383d0f2130ddf2fca6b1d6",
+  "cpu": 712598,
+  "raster": 483840,
+  "div": 5511
+ },
+ {
+  "stage": "south",
+  "frame": 19,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   112,
+   2,
+   0,
+   48,
+   0,
+   10
+  ],
+  "hash": "f7c0f28558471fc53927bdd141c74b88feda8bc348916bef0c38a85245b76991",
+  "cpu": 697235,
+  "raster": 474044,
+  "div": 5291
+ },
+ {
+  "stage": "south",
+  "frame": 20,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   120,
+   2,
+   0,
+   32,
+   0,
+   10
+  ],
+  "hash": "fcc6563fddb800d734ad02c9b5a1db3ffb27199da992a404da73554265c5dcc0",
+  "cpu": 671159,
+  "raster": 469368,
+  "div": 5087
+ },
+ {
+  "stage": "south",
+  "frame": 21,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   128,
+   2,
+   0,
+   16,
+   0,
+   10
+  ],
+  "hash": "315b0a917d0b9bc3660ed8ac98e004628d539daf12060ff5683046ef8fcaa0e1",
+  "cpu": 664815,
+  "raster": 462888,
+  "div": 4943
+ },
+ {
+  "stage": "south",
+  "frame": 22,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   136,
+   2,
+   0,
+   1,
+   0,
+   10
+  ],
+  "hash": "d48aad5bed2e4d056c58d8e935f9aad07606f1de096fb39f5fce29fea61fb7af",
+  "cpu": 646925,
+  "raster": 463308,
+  "div": 4829
+ },
+ {
+  "stage": "south",
+  "frame": 23,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   144,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "e336465004efe9712485316d765c4411e0d27b384bd3eba50c807820da6fb481",
+  "cpu": 641332,
+  "raster": 462764,
+  "div": 4721
+ },
+ {
+  "stage": "south",
+  "frame": 24,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   152,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "6d39d37ea08c5b38ce4a38602dbfaca706d5a8e9a88af04faf6888a0c9e2965c",
+  "cpu": 626620,
+  "raster": 472468,
+  "div": 4667
+ },
+ {
+  "stage": "south",
+  "frame": 25,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   160,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "5b1820e8c4cd54e59391a1a00797a27eab9e21c5688dbeeebeed4cd443b6e1cf",
+  "cpu": 616557,
+  "raster": 477572,
+  "div": 4558
+ },
+ {
+  "stage": "south",
+  "frame": 26,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   168,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "4fb9661851e4492dc92ebb10f15895fc4b3e3500a45f1fb8cf21a45b9613110c",
+  "cpu": 590420,
+  "raster": 485312,
+  "div": 4396
+ },
+ {
+  "stage": "south",
+  "frame": 27,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   176,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "fc270b40d162fc102f30e4a402524bfe140e8e54f72f5c1453f6e87fb4ba4ee0",
+  "cpu": 585594,
+  "raster": 489008,
+  "div": 4336
+ },
+ {
+  "stage": "south",
+  "frame": 28,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   184,
+   2,
+   0,
+   0,
+   0,
+   10
+  ],
+  "hash": "15faefb35d67bc35a6674e170232d03689756146449c027ad3bd6044f678a6ce",
+  "cpu": 569079,
+  "raster": 492312,
+  "div": 4270
+ },
+ {
+  "stage": "south",
+  "frame": 29,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   192,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "3bcbc001536cbe130b04b403b91c0c7561eb7e64ff6839049bd2bb24e01551ed",
+  "cpu": 549866,
+  "raster": 483840,
+  "div": 4049
+ },
+ {
+  "stage": "south",
+  "frame": 30,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   200,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "f321a5c74d8adb82773f7ccaef3aef56cd2f400695dac672d3317415be012707",
+  "cpu": 521183,
+  "raster": 480552,
+  "div": 3821
+ },
+ {
+  "stage": "south",
+  "frame": 31,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   208,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "caa102aea7efe8e9249a9ecaa1a7918b832f93ec25a78f8c5bb8bd5275437563",
+  "cpu": 510802,
+  "raster": 475240,
+  "div": 3655
+ },
+ {
+  "stage": "south",
+  "frame": 32,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   216,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "4c446c99504c204953c47e62a69de822feb7752b0a2fa8cabc74722b32b9e085",
+  "cpu": 484957,
+  "raster": 477044,
+  "div": 3464
+ },
+ {
+  "stage": "south",
+  "frame": 33,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   224,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "e8f8d0f4f7b8ec19199ad5be8208883d184c939c516dcde821e755e0852adbee",
+  "cpu": 468547,
+  "raster": 464912,
+  "div": 3209
+ },
+ {
+  "stage": "south",
+  "frame": 34,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   232,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "38eaa8ccf9b3d9e07406a1ff4fc3ffe870d877a170dd93196d7674f3b48434ef",
+  "cpu": 445253,
+  "raster": 461096,
+  "div": 3082
+ },
+ {
+  "stage": "south",
+  "frame": 35,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   240,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "ff87df07306ac8bf6e4116bd9e851fc50a053bc311ef5fbecf51344a6761a3d4",
+  "cpu": 445328,
+  "raster": 456196,
+  "div": 3012
+ },
+ {
+  "stage": "south",
+  "frame": 36,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   248,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "8e7d2b8914536c8697b6ee45cde64b3aef6257bac2721741cb3b1d3582a64a90",
+  "cpu": 435253,
+  "raster": 457460,
+  "div": 2997
+ },
+ {
+  "stage": "south",
+  "frame": 37,
+  "pad": 129,
+  "state": [
+   640,
+   1920,
+   0,
+   256,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "d9df4658285250edbac3e9a297eb2d20e1cdbaa7c9254798cee13ea6e5b8f62a",
+  "cpu": 443468,
+  "raster": 461068,
+  "div": 3060
+ },
+ {
+  "stage": "recover",
+  "frame": 38,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   248,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "06017a7838dfee4834b81eeac0ae51cd5ffa98b14d18ade5430f96fdc7e2305a",
+  "cpu": 435228,
+  "raster": 457460,
+  "div": 2997
+ },
+ {
+  "stage": "recover",
+  "frame": 39,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   240,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "be2aaa7081ec547dff546eaa5522095c5906241e5240166cd2bde31330f59f93",
+  "cpu": 445398,
+  "raster": 456196,
+  "div": 3012
+ },
+ {
+  "stage": "recover",
+  "frame": 40,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   232,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "8858ed5c55362c2c4bdf631b89ea064d3bb625be080fe72e26c1855fd52cc466",
+  "cpu": 445128,
+  "raster": 461096,
+  "div": 3082
+ },
+ {
+  "stage": "recover",
+  "frame": 41,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   224,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "4716cf30f60c86882b9db1a5e4f2e245847a6e722e7e5901b12ab09ac98cfe4f",
+  "cpu": 463781,
+  "raster": 464912,
+  "div": 3209
+ },
+ {
+  "stage": "recover",
+  "frame": 42,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   216,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "beb93f4b5da45ae5f7f5a5e76ec7d04edc8c6d5c5287c996455719e82e291e49",
+  "cpu": 480146,
+  "raster": 476976,
+  "div": 3464
+ },
+ {
+  "stage": "recover",
+  "frame": 43,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   208,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "d0fd9fe18bc80e2d53118bbdd2c5e4606a3b83c3df05d7260ad7f74fb90199cf",
+  "cpu": 506079,
+  "raster": 475224,
+  "div": 3655
+ },
+ {
+  "stage": "recover",
+  "frame": 44,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   200,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "589725b9e599567e0b113c84d1709e6ff5b32cef60e61ffd827aaaf8442cf728",
+  "cpu": 516367,
+  "raster": 480744,
+  "div": 3821
+ },
+ {
+  "stage": "recover",
+  "frame": 45,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   192,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "36963a17420854212cc77b218a6ec85b7ffc1d86b142f40416b0f96aeb970126",
+  "cpu": 545263,
+  "raster": 483972,
+  "div": 4049
+ },
+ {
+  "stage": "recover",
+  "frame": 46,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   184,
+   1,
+   0,
+   1,
+   0,
+   2
+  ],
+  "hash": "0b65079fc5d417577e2bec3feadf4dcb327386c3d20347205e9f9c7f8e185bb9",
+  "cpu": 560371,
+  "raster": 491424,
+  "div": 4266
+ },
+ {
+  "stage": "recover",
+  "frame": 47,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   176,
+   1,
+   0,
+   16,
+   0,
+   2
+  ],
+  "hash": "8189aae70b58717809ab361dd8a2eb56f415fad8c34e132c96e73a41e8cf77f8",
+  "cpu": 576779,
+  "raster": 488520,
+  "div": 4332
+ },
+ {
+  "stage": "recover",
+  "frame": 48,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   168,
+   1,
+   0,
+   32,
+   0,
+   2
+  ],
+  "hash": "64cc411961536347acdd7d171b75f7186d1c194d2c533fdfb87926d625c99064",
+  "cpu": 581761,
+  "raster": 484520,
+  "div": 4392
+ },
+ {
+  "stage": "recover",
+  "frame": 49,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   160,
+   1,
+   0,
+   48,
+   0,
+   2
+  ],
+  "hash": "a53e49d28eec3b186d0971996f5a0ee7c656188ce26dee0d49ac204508926d59",
+  "cpu": 607890,
+  "raster": 477100,
+  "div": 4554
+ },
+ {
+  "stage": "recover",
+  "frame": 50,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   152,
+   1,
+   0,
+   66,
+   0,
+   2
+  ],
+  "hash": "aa08f7855b93c0fe8a4aa21e4b19c37c8eeb82f9063df6f43ba6885173ddb253",
+  "cpu": 617901,
+  "raster": 471668,
+  "div": 4663
+ },
+ {
+  "stage": "recover",
+  "frame": 51,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   144,
+   1,
+   0,
+   83,
+   0,
+   2
+  ],
+  "hash": "ab9776ad2f0ade4e749faad0e1d47cdfe0afa47db25dd38f4d7ba8a1bf892fb6",
+  "cpu": 632560,
+  "raster": 462156,
+  "div": 4717
+ },
+ {
+  "stage": "recover",
+  "frame": 52,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   136,
+   1,
+   0,
+   101,
+   0,
+   2
+  ],
+  "hash": "5b09c19d70996b43c6ebf2d494c21264671fc709d13a4254b8812beb765e5f68",
+  "cpu": 638148,
+  "raster": 462288,
+  "div": 4825
+ },
+ {
+  "stage": "recover",
+  "frame": 53,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   128,
+   1,
+   0,
+   120,
+   0,
+   2
+  ],
+  "hash": "f47c537a46057fb8b0e1979ea2555fe2f3583cb64fd83e869ce3c3ecf8b6920d",
+  "cpu": 655856,
+  "raster": 462416,
+  "div": 4939
+ },
+ {
+  "stage": "recover",
+  "frame": 54,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   120,
+   1,
+   0,
+   138,
+   0,
+   2
+  ],
+  "hash": "3bca38abaa186b765111ac8ed6e769150587cc90e34d7e497b51f1c2344e6c16",
+  "cpu": 662273,
+  "raster": 468496,
+  "div": 5083
+ },
+ {
+  "stage": "recover",
+  "frame": 55,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   112,
+   1,
+   0,
+   157,
+   0,
+   2
+  ],
+  "hash": "f84ef13de3e14e508fe243675ecf61db9c0fecf3ed305dd1c0364a3c871385c2",
+  "cpu": 688239,
+  "raster": 473172,
+  "div": 5287
+ },
+ {
+  "stage": "recover",
+  "frame": 56,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   104,
+   1,
+   0,
+   176,
+   0,
+   2
+  ],
+  "hash": "61e99d14ea7a3f34a23001c603ac6362c41c258815e02c3dc368d7b00d7ea5c5",
+  "cpu": 703478,
+  "raster": 482864,
+  "div": 5507
+ },
+ {
+  "stage": "recover",
+  "frame": 57,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   96,
+   1,
+   0,
+   195,
+   0,
+   2
+  ],
+  "hash": "7ffbc796d1a0ec1c7557fae585144fbc5a6848a4c95b8d724608df29f46d1a4e",
+  "cpu": 741307,
+  "raster": 490928,
+  "div": 5783
+ },
+ {
+  "stage": "recover",
+  "frame": 58,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   88,
+   1,
+   0,
+   213,
+   0,
+   2
+  ],
+  "hash": "3c6c5a741ca69f648f5f77b68bd922d05c9ee56b13390f1531ed6253ae374042",
+  "cpu": 740420,
+  "raster": 497272,
+  "div": 5841
+ },
+ {
+  "stage": "recover",
+  "frame": 59,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   80,
+   1,
+   0,
+   232,
+   0,
+   2
+  ],
+  "hash": "19eeb2de522576c3644310d712601fcac7931c85e2ea47d02f2c3ef91a23c6d3",
+  "cpu": 748735,
+  "raster": 496628,
+  "div": 5866
+ },
+ {
+  "stage": "recover",
+  "frame": 60,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   72,
+   1,
+   0,
+   250,
+   0,
+   2
+  ],
+  "hash": "e9a6df75df2957b3c077fb788c13975a7cb6832c0201c54d96dca04aa8417a0d",
+  "cpu": 742093,
+  "raster": 498480,
+  "div": 5876
+ },
+ {
+  "stage": "recover",
+  "frame": 61,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   64,
+   1,
+   0,
+   267,
+   0,
+   2
+  ],
+  "hash": "ac830bfca3270380d403a5638b0be9cec5191bc1e00502730798e67a7ccdf2a4",
+  "cpu": 759214,
+  "raster": 498760,
+  "div": 5996
+ },
+ {
+  "stage": "recover",
+  "frame": 62,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   56,
+   1,
+   0,
+   284,
+   0,
+   2
+  ],
+  "hash": "90733d2dcb8754d4119b8efa55b318f01b3024cbabf1fe6a9b0118f4f654250a",
+  "cpu": 772194,
+  "raster": 501176,
+  "div": 6168
+ },
+ {
+  "stage": "recover",
+  "frame": 63,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   48,
+   1,
+   0,
+   300,
+   0,
+   2
+  ],
+  "hash": "bbb9ab62f7ca5872c8dad610e75a4091da7e8dffb1b68c44602cfe556589f65f",
+  "cpu": 793305,
+  "raster": 505412,
+  "div": 6322
+ },
+ {
+  "stage": "recover",
+  "frame": 64,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   40,
+   1,
+   0,
+   316,
+   0,
+   2
+  ],
+  "hash": "f6af37138662d3c41e19c7f845074de261e345b30183db7795239d651fef547d",
+  "cpu": 802887,
+  "raster": 508012,
+  "div": 6476
+ },
+ {
+  "stage": "recover",
+  "frame": 65,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   32,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "2dae084e2b4224fac9dfc573b791927afaccb5c53f02ad4802027726a11c99ea",
+  "cpu": 811520,
+  "raster": 500836,
+  "div": 6477
+ },
+ {
+  "stage": "recover",
+  "frame": 66,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   24,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "e7351836d18c5fa1dfef71c4b78348234cb2bfab4066cb1fe48b37306f3f9044",
+  "cpu": 794865,
+  "raster": 495744,
+  "div": 6362
+ },
+ {
+  "stage": "recover",
+  "frame": 67,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   16,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "385c67ffd097beb730ce737c3dd657fdc1dff9b332438e83c7a227bd5872d2d7",
+  "cpu": 787257,
+  "raster": 487952,
+  "div": 6211
+ },
+ {
+  "stage": "recover",
+  "frame": 68,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   8,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "51684700b993d6b3849b06fbd6c4d2651ca0e75b6b78a071072893e97c43a389",
+  "cpu": 764761,
+  "raster": 483728,
+  "div": 6053
+ },
+ {
+  "stage": "recover",
+  "frame": 69,
+  "pad": 65,
+  "state": [
+   640,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "89a766277b221f75e4270957593be9dd693f440524092f205c6103ade3620c62",
+  "cpu": 762944,
+  "raster": 477328,
+  "div": 5963
+ },
+ {
+  "stage": "forward",
+  "frame": 70,
+  "pad": 16,
+  "state": [
+   684,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "b2c8d0540e06fd84fa186687239fca102b6d55ece76fac915e005357148d583a",
+  "cpu": 769372,
+  "raster": 484584,
+  "div": 6104
+ },
+ {
+  "stage": "forward",
+  "frame": 71,
+  "pad": 16,
+  "state": [
+   728,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "86eabd9839201288d4bef75f2ce42bc6bac100454aaf8ad7afdbf140b9bd56a9",
+  "cpu": 782389,
+  "raster": 490792,
+  "div": 6242
+ },
+ {
+  "stage": "forward",
+  "frame": 72,
+  "pad": 16,
+  "state": [
+   772,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "6dbbae6e467c64954576a3e8ae3132be078da2841c689cee2a31feb3152f7a81",
+  "cpu": 790393,
+  "raster": 498512,
+  "div": 6435
+ },
+ {
+  "stage": "forward",
+  "frame": 73,
+  "pad": 16,
+  "state": [
+   816,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "8006d0d361f4cb87ba4fc8b6783b36644bb12616c27046f83fd77834f35cfc20",
+  "cpu": 808279,
+  "raster": 507780,
+  "div": 6628
+ },
+ {
+  "stage": "forward",
+  "frame": 74,
+  "pad": 16,
+  "state": [
+   860,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "f016e9a825d6ee9d650ae5996fc23057784e229643aca1c17a73c1929485bb4c",
+  "cpu": 831297,
+  "raster": 518524,
+  "div": 6879
+ },
+ {
+  "stage": "forward",
+  "frame": 75,
+  "pad": 16,
+  "state": [
+   904,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "bdf3bc921ac1cdaadfa88ffb5aaab246e3fdf1f8d8842dc35de63c8318fa3144",
+  "cpu": 849416,
+  "raster": 528048,
+  "div": 7073
+ },
+ {
+  "stage": "forward",
+  "frame": 76,
+  "pad": 16,
+  "state": [
+   948,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "2439afdfb4d901c6d015ee36818b6df997ca90acde019830ded406218732870d",
+  "cpu": 857067,
+  "raster": 534856,
+  "div": 7149
+ },
+ {
+  "stage": "forward",
+  "frame": 77,
+  "pad": 16,
+  "state": [
+   992,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "185d327fe5c22f95230a29a71ac8b37abc4cee4c0c61f76383ed983060e811f2",
+  "cpu": 868516,
+  "raster": 543312,
+  "div": 7258
+ },
+ {
+  "stage": "forward",
+  "frame": 78,
+  "pad": 16,
+  "state": [
+   1036,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "765c4e0ac83b5268e87b1944e80c3a8019abbc404172b83e88e50ecde0f35b2c",
+  "cpu": 867317,
+  "raster": 551616,
+  "div": 7340
+ },
+ {
+  "stage": "forward",
+  "frame": 79,
+  "pad": 16,
+  "state": [
+   1080,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "ffe2bed2ecdb74fc89059bdc41fd975cf88012d8431142e49058e0f2cd12bc2f",
+  "cpu": 876301,
+  "raster": 558556,
+  "div": 7428
+ },
+ {
+  "stage": "forward",
+  "frame": 80,
+  "pad": 16,
+  "state": [
+   1124,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "1a79ff3ec5f00abc9c9b46f207dd7911d40efb69c2e01cc9d236ce90ccfc80a8",
+  "cpu": 885126,
+  "raster": 563500,
+  "div": 7513
+ },
+ {
+  "stage": "forward",
+  "frame": 81,
+  "pad": 16,
+  "state": [
+   1168,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "464f91aa226501183a48fedbdc3e1ef9f97f4376a9256cc69184f86cb74dff1c",
+  "cpu": 892848,
+  "raster": 567560,
+  "div": 7587
+ },
+ {
+  "stage": "forward",
+  "frame": 82,
+  "pad": 16,
+  "state": [
+   1212,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "804c3f26769bca943577c9c0710fcb8201834063386d40a620fc3c321721bdb2",
+  "cpu": 886590,
+  "raster": 569180,
+  "div": 7515
+ },
+ {
+  "stage": "forward",
+  "frame": 83,
+  "pad": 16,
+  "state": [
+   1256,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "73d08aa79d2203b0312fd3ebbd04b3b3bb44b2abbb3aa5946a939fd065454ee2",
+  "cpu": 879256,
+  "raster": 566680,
+  "div": 7433
+ },
+ {
+  "stage": "forward",
+  "frame": 84,
+  "pad": 16,
+  "state": [
+   1300,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "8122530b04b62ab74844c7d6e36b9fffe03fe99963aa246ba045e7f7950dbef3",
+  "cpu": 862476,
+  "raster": 563500,
+  "div": 7339
+ },
+ {
+  "stage": "forward",
+  "frame": 85,
+  "pad": 16,
+  "state": [
+   1344,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "938551416aeebe2deed23e58979ac420d337972466f234d87876db44acd86294",
+  "cpu": 854557,
+  "raster": 559864,
+  "div": 7244
+ },
+ {
+  "stage": "forward",
+  "frame": 86,
+  "pad": 16,
+  "state": [
+   1388,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "dcd4ff7140120aed658541cea25b86011dab96b480fd4ef085fa78785149c3f4",
+  "cpu": 843818,
+  "raster": 545348,
+  "div": 7113
+ },
+ {
+  "stage": "forward",
+  "frame": 87,
+  "pad": 16,
+  "state": [
+   1432,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "f1459ab1d57fc401964b804c981bbb7064205c93c655263c87e77417306ccc89",
+  "cpu": 840246,
+  "raster": 535040,
+  "div": 7075
+ },
+ {
+  "stage": "forward",
+  "frame": 88,
+  "pad": 16,
+  "state": [
+   1476,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "ba938984025990891ecb09e323febc2880e3e596f02c3bfb0d3d992da61be69c",
+  "cpu": 801442,
+  "raster": 535192,
+  "div": 6722
+ },
+ {
+  "stage": "forward",
+  "frame": 89,
+  "pad": 16,
+  "state": [
+   1520,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   321,
+   0,
+   2
+  ],
+  "hash": "971667d2ae24be932ea5d7d730b6043d6ff5067485299ade8444ceba394dbecf",
+  "cpu": 800211,
+  "raster": 542552,
+  "div": 6723
+ },
+ {
+  "stage": "forward",
+  "frame": 90,
+  "pad": 16,
+  "state": [
+   1564,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   306,
+   0,
+   2
+  ],
+  "hash": "9192223a3e8343c6b0b67d62aae56d7849f69b58393e2265ef70808b9c81fb87",
+  "cpu": 802082,
+  "raster": 556280,
+  "div": 6855
+ },
+ {
+  "stage": "forward",
+  "frame": 91,
+  "pad": 16,
+  "state": [
+   1608,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   290,
+   0,
+   2
+  ],
+  "hash": "f078fa9bf04d5681a878d5f7826fe6c3a9e5fa2190a34630ccfe28ffe913821a",
+  "cpu": 800953,
+  "raster": 564100,
+  "div": 6864
+ },
+ {
+  "stage": "forward",
+  "frame": 92,
+  "pad": 16,
+  "state": [
+   1652,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   273,
+   0,
+   2
+  ],
+  "hash": "8ed2e4695c2d4dd0f1c18343268c096b4365316935b392fc73d8678be05482ff",
+  "cpu": 804727,
+  "raster": 574916,
+  "div": 6924
+ },
+ {
+  "stage": "forward",
+  "frame": 93,
+  "pad": 16,
+  "state": [
+   1696,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   256,
+   0,
+   2
+  ],
+  "hash": "b6b1dccf1bfe76b12be3548238f4967390b5a64ac9b546ddae389869e4e01d29",
+  "cpu": 806291,
+  "raster": 586348,
+  "div": 6935
+ },
+ {
+  "stage": "forward",
+  "frame": 94,
+  "pad": 16,
+  "state": [
+   1740,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   238,
+   0,
+   2
+  ],
+  "hash": "9f34daeec4f0dfefcc820e08d699e7fe6799918bb019c2abc1a850457d8584a5",
+  "cpu": 805838,
+  "raster": 587328,
+  "div": 6911
+ },
+ {
+  "stage": "forward",
+  "frame": 95,
+  "pad": 16,
+  "state": [
+   1784,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   220,
+   0,
+   2
+  ],
+  "hash": "f7b89ed32092fcb97be849310911cfacd88a6aececca2eb1bf08a7b4604e66b7",
+  "cpu": 807618,
+  "raster": 579164,
+  "div": 6907
+ },
+ {
+  "stage": "forward",
+  "frame": 96,
+  "pad": 16,
+  "state": [
+   1828,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   201,
+   0,
+   2
+  ],
+  "hash": "7608f49b7c116a0a8fa462e352c1a20e0401a5cb41dc4fdb694e979351d7aa84",
+  "cpu": 770473,
+  "raster": 565828,
+  "div": 6598
+ },
+ {
+  "stage": "forward",
+  "frame": 97,
+  "pad": 16,
+  "state": [
+   1872,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   182,
+   0,
+   2
+  ],
+  "hash": "1187439c58aff73f6a45d2e4fe9e9929a25f61be05a504bfa99938ed60d57615",
+  "cpu": 773038,
+  "raster": 552484,
+  "div": 6612
+ },
+ {
+  "stage": "forward",
+  "frame": 98,
+  "pad": 16,
+  "state": [
+   1916,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   164,
+   0,
+   2
+  ],
+  "hash": "362868ebe6635fdf326f00b69d1f84a667b7393892d93d2f53b2b9f0caf1586f",
+  "cpu": 782562,
+  "raster": 535052,
+  "div": 6705
+ },
+ {
+  "stage": "forward",
+  "frame": 99,
+  "pad": 16,
+  "state": [
+   1960,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   145,
+   0,
+   2
+  ],
+  "hash": "1f8b3ffaee05ff497f4d881ddcd1e8ea66eea1fc090dc12f50d2f352e80b3c12",
+  "cpu": 781127,
+  "raster": 521312,
+  "div": 6667
+ },
+ {
+  "stage": "forward",
+  "frame": 100,
+  "pad": 16,
+  "state": [
+   2004,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   126,
+   0,
+   2
+  ],
+  "hash": "a24d41ccaef6cb4594dedd8f772bb6e7fa6fb86b2d509dff610b0f989abe939a",
+  "cpu": 773862,
+  "raster": 504720,
+  "div": 6557
+ },
+ {
+  "stage": "forward",
+  "frame": 101,
+  "pad": 16,
+  "state": [
+   2048,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   107,
+   0,
+   2
+  ],
+  "hash": "4c8d5447746d3579812ff7b24a9db61d2bee91d13734206867fa1b1217058096",
+  "cpu": 753586,
+  "raster": 482960,
+  "div": 6397
+ },
+ {
+  "stage": "forward",
+  "frame": 102,
+  "pad": 16,
+  "state": [
+   2092,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   89,
+   0,
+   2
+  ],
+  "hash": "95e59418ff6e0a1f6d567fefd760b8a89fa497d79b837df45ba86f68ca9c8ba6",
+  "cpu": 715831,
+  "raster": 474708,
+  "div": 5958
+ },
+ {
+  "stage": "forward",
+  "frame": 103,
+  "pad": 16,
+  "state": [
+   2136,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   71,
+   0,
+   2
+  ],
+  "hash": "df6f7829fe9f321b121dd546173d58e359d349b592d142e33f5f364d08d218f0",
+  "cpu": 699319,
+  "raster": 474192,
+  "div": 5722
+ },
+ {
+  "stage": "forward",
+  "frame": 104,
+  "pad": 16,
+  "state": [
+   2180,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   54,
+   0,
+   2
+  ],
+  "hash": "cfa9baeb6e6acb4baf002223027186739380e22de0252bd31d4043ac99503442",
+  "cpu": 671134,
+  "raster": 474184,
+  "div": 5335
+ },
+ {
+  "stage": "forward",
+  "frame": 105,
+  "pad": 16,
+  "state": [
+   2224,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   37,
+   0,
+   2
+  ],
+  "hash": "a168a60270a2aa0d1b91ce3f126f7fbc73408c6a7528e567992e04c816a45b8b",
+  "cpu": 673911,
+  "raster": 477164,
+  "div": 5360
+ },
+ {
+  "stage": "forward",
+  "frame": 106,
+  "pad": 16,
+  "state": [
+   2268,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   21,
+   0,
+   2
+  ],
+  "hash": "0f39b7164c64bd63453fe90eb5a703307f26574f9799eb05615b5ea9790feeeb",
+  "cpu": 677617,
+  "raster": 480672,
+  "div": 5394
+ },
+ {
+  "stage": "forward",
+  "frame": 107,
+  "pad": 16,
+  "state": [
+   2312,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   6,
+   0,
+   2
+  ],
+  "hash": "5544300dd42685f04174343e9f33746a8d2aeb3fd23bc29692ccad6c9dda3dbb",
+  "cpu": 538491,
+  "raster": 484792,
+  "div": 3797
+ },
+ {
+  "stage": "forward",
+  "frame": 108,
+  "pad": 16,
+  "state": [
+   2356,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "ea99ba7c73e8a8b43f9cf98ded40ca4b5cab65fb292db21958aa242cd190ffae",
+  "cpu": 531124,
+  "raster": 488264,
+  "div": 3714
+ },
+ {
+  "stage": "forward",
+  "frame": 109,
+  "pad": 16,
+  "state": [
+   2400,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "6dec6442453cf42b1362ed23f92e5c7fd266f427dc7933fbea7a40aa27b0957f",
+  "cpu": 537019,
+  "raster": 491792,
+  "div": 3784
+ },
+ {
+  "stage": "forward",
+  "frame": 110,
+  "pad": 16,
+  "state": [
+   2444,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "b3f2ebff0fbf3e448d35fd3f7c31d40d9d2ed72b73f8a5704de1bf6c08155445",
+  "cpu": 543006,
+  "raster": 494376,
+  "div": 3854
+ },
+ {
+  "stage": "forward",
+  "frame": 111,
+  "pad": 16,
+  "state": [
+   2488,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "2090a4653790dd5ffcbe5595b50ffd562f85f1247cfdfb93550cef247e82759f",
+  "cpu": 546034,
+  "raster": 498120,
+  "div": 3910
+ },
+ {
+  "stage": "forward",
+  "frame": 112,
+  "pad": 16,
+  "state": [
+   2532,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "23836b3e98425dfe4b01ef433e108ac1c81d1dbf509206c448995fa10aa58d91",
+  "cpu": 544429,
+  "raster": 503440,
+  "div": 3979
+ },
+ {
+  "stage": "forward",
+  "frame": 113,
+  "pad": 16,
+  "state": [
+   2576,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "2d30419cfa878a59567d5c5e2a49f55d2d9dd1ce2cd0e5645a65ab583532bf61",
+  "cpu": 539352,
+  "raster": 509684,
+  "div": 4035
+ },
+ {
+  "stage": "forward",
+  "frame": 114,
+  "pad": 16,
+  "state": [
+   2620,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "de350b3d894014991b84d499abe5c2847e67b7168f4b3d46438b0d0957a317b3",
+  "cpu": 545938,
+  "raster": 518384,
+  "div": 4119
+ },
+ {
+  "stage": "forward",
+  "frame": 115,
+  "pad": 16,
+  "state": [
+   2664,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "2fa4c94ee04033307e68eda714bfa39411684a3036cdc44f74c0da5c81a1099f",
+  "cpu": 552320,
+  "raster": 527552,
+  "div": 4203
+ },
+ {
+  "stage": "forward",
+  "frame": 116,
+  "pad": 16,
+  "state": [
+   2708,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "c364f62ff7be29c056555521f3d25dba46ef1dbb8e1b14865d7d212e332d2f47",
+  "cpu": 568682,
+  "raster": 537220,
+  "div": 4366
+ },
+ {
+  "stage": "forward",
+  "frame": 117,
+  "pad": 16,
+  "state": [
+   2752,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "f96e39342498f343c4a62a30ef323d0a826fb19a97fb7074f26538e918db499d",
+  "cpu": 550352,
+  "raster": 536716,
+  "div": 4182
+ },
+ {
+  "stage": "forward",
+  "frame": 118,
+  "pad": 16,
+  "state": [
+   2796,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "e5f75aba5bbf88302efd0ff517a3a37cbbcc88253de9e7e61e76cc2b6a7f075f",
+  "cpu": 545553,
+  "raster": 538508,
+  "div": 4126
+ },
+ {
+  "stage": "forward",
+  "frame": 119,
+  "pad": 16,
+  "state": [
+   2840,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "13d91e6a03ff112d72f2fec0d2177da62f5bbf8b75b560703b6d35e6bd3d5516",
+  "cpu": 531563,
+  "raster": 540216,
+  "div": 4070
+ },
+ {
+  "stage": "forward",
+  "frame": 120,
+  "pad": 16,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "90479d8226d12d84d63376bfce8007a5edcb8fe75df77ec66563416580555503",
+  "cpu": 524514,
+  "raster": 540288,
+  "div": 3986
+ },
+ {
+  "stage": "sweep",
+  "frame": 121,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   8,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "958daf24bd752db83be1c13c99edbbfb6483f050321ce4915696b3bcb1f94caf",
+  "cpu": 530781,
+  "raster": 541612,
+  "div": 4041
+ },
+ {
+  "stage": "sweep",
+  "frame": 122,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   16,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "8419fb480a09fb3fa0325581f9889e32452333cba32a796f733d0e04e85a659f",
+  "cpu": 535392,
+  "raster": 537268,
+  "div": 4006
+ },
+ {
+  "stage": "sweep",
+  "frame": 123,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   24,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "55656302865b7c729b764d5ffd17594f34b547fb375e4771d723de815a7feac8",
+  "cpu": 524673,
+  "raster": 537356,
+  "div": 3956
+ },
+ {
+  "stage": "sweep",
+  "frame": 124,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   32,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "489178f10c208a406dedd48668132a5b93e42d073e5713301d50dd12fc1cbee6",
+  "cpu": 525370,
+  "raster": 531400,
+  "div": 3892
+ },
+ {
+  "stage": "sweep",
+  "frame": 125,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   40,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "3cee8f7f87a9177e97baa7c6c8847dd09cc0a894d50f0e3a8418d3d29323a50e",
+  "cpu": 504046,
+  "raster": 529316,
+  "div": 3745
+ },
+ {
+  "stage": "sweep",
+  "frame": 126,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   48,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "1438cff7f4cff90e490596cd08654b9f9a8dcf7c7a6ed29e99246a02c52cf5f0",
+  "cpu": 491936,
+  "raster": 510600,
+  "div": 3521
+ },
+ {
+  "stage": "sweep",
+  "frame": 127,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   56,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "4253a429195d2545ee092d4369b1eb83b19ff0a483442101fa58533b714a9dc7",
+  "cpu": 479107,
+  "raster": 506088,
+  "div": 3437
+ },
+ {
+  "stage": "sweep",
+  "frame": 128,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   64,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "83c2f5b7f25c09dbf5a1d64c1398754ba17d7ef0eea1fb7a64a76f4c18199739",
+  "cpu": 483619,
+  "raster": 503524,
+  "div": 3422
+ },
+ {
+  "stage": "sweep",
+  "frame": 129,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   72,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "61a675a482b1a0c05e07e07fa2261775f69b5aa166e3553dd81ebf3dbe2d8438",
+  "cpu": 477417,
+  "raster": 506772,
+  "div": 3422
+ },
+ {
+  "stage": "sweep",
+  "frame": 130,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   80,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "0a3458fe9ba6c7a4c7a6725ad430ac90f93f1d4ca14c204b751127b1179218df",
+  "cpu": 483533,
+  "raster": 504408,
+  "div": 3415
+ },
+ {
+  "stage": "sweep",
+  "frame": 131,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   88,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "41dbd56ffc309a0c4499ce8e5b77d2581af4455c215671b7d7a3cf94911c5326",
+  "cpu": 474683,
+  "raster": 502400,
+  "div": 3387
+ },
+ {
+  "stage": "sweep",
+  "frame": 132,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   96,
+   1,
+   0,
+   11,
+   0,
+   2
+  ],
+  "hash": "03a7faae141e6c22ae27336d103563a2f4c46005b7280eff5b3ffdecd4b1dbd4",
+  "cpu": 519736,
+  "raster": 495364,
+  "div": 3805
+ },
+ {
+  "stage": "sweep",
+  "frame": 133,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   104,
+   1,
+   0,
+   27,
+   0,
+   2
+  ],
+  "hash": "e2a8019f4a44c54358c613365802bc90c20fcc6a6117f4ecc0e50d2df02c3da7",
+  "cpu": 510663,
+  "raster": 499068,
+  "div": 3783
+ },
+ {
+  "stage": "sweep",
+  "frame": 134,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   112,
+   1,
+   0,
+   43,
+   0,
+   2
+  ],
+  "hash": "718b373b7a944abb7a92b93aea4dccd7d3bf330f28b57360aaa87886bf4a6bc9",
+  "cpu": 514154,
+  "raster": 498328,
+  "div": 3759
+ },
+ {
+  "stage": "sweep",
+  "frame": 135,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   120,
+   1,
+   0,
+   60,
+   0,
+   2
+  ],
+  "hash": "4b5dfbe5547e34aa6bab3545b39928ef8786aff0c24f46741273caad630bbfe1",
+  "cpu": 504695,
+  "raster": 502736,
+  "div": 3729
+ },
+ {
+  "stage": "sweep",
+  "frame": 136,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   128,
+   1,
+   0,
+   77,
+   0,
+   2
+  ],
+  "hash": "bc49cbb45f158b0cf8807be9b9681c567bd3134f27374e2134cb1e8cb42c3a8d",
+  "cpu": 511757,
+  "raster": 504148,
+  "div": 3723
+ },
+ {
+  "stage": "sweep",
+  "frame": 137,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   136,
+   1,
+   0,
+   95,
+   0,
+   2
+  ],
+  "hash": "da128d076b7176a7440fde0d6852dd4cb866e2c3e4a3e9b285260346a6331888",
+  "cpu": 504180,
+  "raster": 508924,
+  "div": 3707
+ },
+ {
+  "stage": "sweep",
+  "frame": 138,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   144,
+   1,
+   0,
+   114,
+   0,
+   2
+  ],
+  "hash": "23f32dfd02d66003815091f912164aee82571895e033bb008e9692e08623d87f",
+  "cpu": 507215,
+  "raster": 509824,
+  "div": 3675
+ },
+ {
+  "stage": "sweep",
+  "frame": 139,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   152,
+   1,
+   0,
+   132,
+   0,
+   2
+  ],
+  "hash": "8c3b3a025dd9f6847910f7d924dbc80dfd3aff09c0f08ef4e4c7325b6943d829",
+  "cpu": 500186,
+  "raster": 513836,
+  "div": 3682
+ },
+ {
+  "stage": "sweep",
+  "frame": 140,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   160,
+   1,
+   0,
+   151,
+   0,
+   2
+  ],
+  "hash": "d8fbbe17d239827c82a5c904aeae64cd5f38110b6c595b728834e29c2e01310e",
+  "cpu": 504189,
+  "raster": 512612,
+  "div": 3682
+ },
+ {
+  "stage": "sweep",
+  "frame": 141,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   168,
+   1,
+   0,
+   170,
+   0,
+   2
+  ],
+  "hash": "61df19b9690b641ee554a82634103bc8e86863b44564d627dc8c78a860a81e00",
+  "cpu": 499134,
+  "raster": 515776,
+  "div": 3710
+ },
+ {
+  "stage": "sweep",
+  "frame": 142,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   176,
+   1,
+   0,
+   189,
+   0,
+   2
+  ],
+  "hash": "2c2d30ea9dafb8b06c1e277f6f266fd8ff8b8a171b93f44cf3516ef873b3d1a2",
+  "cpu": 506876,
+  "raster": 513500,
+  "div": 3731
+ },
+ {
+  "stage": "sweep",
+  "frame": 143,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   184,
+   1,
+   0,
+   207,
+   0,
+   2
+  ],
+  "hash": "696adf2486aa3594794e38f6a9e1dda9b6dfdfe506e4f009eb4cd0a6487a880f",
+  "cpu": 499708,
+  "raster": 512512,
+  "div": 3744
+ },
+ {
+  "stage": "sweep",
+  "frame": 144,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   192,
+   1,
+   0,
+   226,
+   0,
+   2
+  ],
+  "hash": "f3f0520734913877908f031b0d04144f0b1c3ab7d3e23df9ce2709621939a5bc",
+  "cpu": 507883,
+  "raster": 511800,
+  "div": 3779
+ },
+ {
+  "stage": "sweep",
+  "frame": 145,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   200,
+   1,
+   0,
+   244,
+   0,
+   2
+  ],
+  "hash": "4092355182d40873ae619df6645feb50dd240ee070a881810233608868022849",
+  "cpu": 502845,
+  "raster": 515180,
+  "div": 3807
+ },
+ {
+  "stage": "sweep",
+  "frame": 146,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   208,
+   1,
+   0,
+   261,
+   0,
+   2
+  ],
+  "hash": "c21c2782dbda4db345ab7e7bbd075aa8d8990b9096cdcdab32c633653cbbe883",
+  "cpu": 511481,
+  "raster": 516848,
+  "div": 3849
+ },
+ {
+  "stage": "sweep",
+  "frame": 147,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   216,
+   1,
+   0,
+   279,
+   0,
+   2
+  ],
+  "hash": "29d9ebadaf0ea1b9e3f70774aec3065f3e7d319817ae3c2a980155f1319fa9e6",
+  "cpu": 500968,
+  "raster": 520936,
+  "div": 3820
+ },
+ {
+  "stage": "sweep",
+  "frame": 148,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   224,
+   1,
+   0,
+   295,
+   0,
+   2
+  ],
+  "hash": "e5d33cd35954d23ec76803762e74c39f953c3a2f8e47cf01b40e9ef12de18c94",
+  "cpu": 503725,
+  "raster": 519852,
+  "div": 3775
+ },
+ {
+  "stage": "sweep",
+  "frame": 149,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   232,
+   1,
+   0,
+   311,
+   0,
+   2
+  ],
+  "hash": "425e0174dc4dae4eeab1d89c2e43c7c9a395cfce90fe90f794545ab15fd17dce",
+  "cpu": 491775,
+  "raster": 524228,
+  "div": 3718
+ },
+ {
+  "stage": "sweep",
+  "frame": 150,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   240,
+   1,
+   0,
+   326,
+   0,
+   2
+  ],
+  "hash": "6d68aeb89d0407bef9a797506e153d0ab4bf2f1a23e0a51fb42c77456dd3088e",
+  "cpu": 465064,
+  "raster": 504904,
+  "div": 3395
+ },
+ {
+  "stage": "sweep",
+  "frame": 151,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   248,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "039fa29a3f367e3fc3d33952e61ca669ae09177c151c78178ba1b26f90435c3d",
+  "cpu": 451297,
+  "raster": 506332,
+  "div": 3304
+ },
+ {
+  "stage": "sweep",
+  "frame": 152,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   256,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "5056d6b2c9c6b4e78959a07c99e578026b84b455e14cf0afb5dcf6a20e6e8fec",
+  "cpu": 467894,
+  "raster": 498396,
+  "div": 3398
+ },
+ {
+  "stage": "sweep",
+  "frame": 153,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   264,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "8ef954d44b5ab1baf6cf5e98bd7c5d56189c1da1ffa9970f0fc5aa61aaa9ad1b",
+  "cpu": 473848,
+  "raster": 494324,
+  "div": 3510
+ },
+ {
+  "stage": "sweep",
+  "frame": 154,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   272,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "9f7675785671cd058137a7a7d108fa09747762d4f8c977329bc46ce6bad5891d",
+  "cpu": 487932,
+  "raster": 486400,
+  "div": 3598
+ },
+ {
+  "stage": "sweep",
+  "frame": 155,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   280,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "fbc00c7e1a3d9d83202b93fd5438259d8efbf798183884e3a0207157ba7e0d8d",
+  "cpu": 485059,
+  "raster": 481476,
+  "div": 3627
+ },
+ {
+  "stage": "sweep",
+  "frame": 156,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   288,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "297de6eb0ec1db64b2e4bd6f8624ef6d1c5974e7c58053486057d6fff5af795d",
+  "cpu": 491244,
+  "raster": 472652,
+  "div": 3616
+ },
+ {
+  "stage": "sweep",
+  "frame": 157,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   296,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "2bc2732b8c446ab6c05e12b9546184488c508b84a6f75d267b10e98fdad8555b",
+  "cpu": 497146,
+  "raster": 473764,
+  "div": 3763
+ },
+ {
+  "stage": "sweep",
+  "frame": 158,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   304,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "3238969103eaa32dd45ac0a5ac08c0ea4ae43404e14301253520d96a3224816f",
+  "cpu": 530883,
+  "raster": 483940,
+  "div": 4080
+ },
+ {
+  "stage": "sweep",
+  "frame": 159,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   312,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "3d778e64dbb0e72f3c265753b7f353673abc917d698d93201b70614b0adcfc1c",
+  "cpu": 546343,
+  "raster": 489772,
+  "div": 4299
+ },
+ {
+  "stage": "sweep",
+  "frame": 160,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   320,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "a72f149fb621730a501635eae87088466101fb30911b2ff1fa57384c72d8a253",
+  "cpu": 562440,
+  "raster": 485832,
+  "div": 4367
+ },
+ {
+  "stage": "sweep",
+  "frame": 161,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   328,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "b7ea2ba54b8b32fff18faebb34e0f31de64dd6dfadd8311d93ac17d732e62bc2",
+  "cpu": 563804,
+  "raster": 487476,
+  "div": 4423
+ },
+ {
+  "stage": "sweep",
+  "frame": 162,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   336,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "f06b374404f3c126f44bc760c334d628c53017898cac5c25ef75dcab767f7c18",
+  "cpu": 591543,
+  "raster": 491756,
+  "div": 4643
+ },
+ {
+  "stage": "sweep",
+  "frame": 163,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   344,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "184f5715374b36aa7b0dcc091701f24bd4263ffe1241ddf43a728ddf63052497",
+  "cpu": 600419,
+  "raster": 496736,
+  "div": 4801
+ },
+ {
+  "stage": "sweep",
+  "frame": 164,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   352,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "5c8c8f57f3675db51b06af93bf01f57157c2ee7f6e8af69235ed80e333c335e9",
+  "cpu": 615174,
+  "raster": 490576,
+  "div": 4868
+ },
+ {
+  "stage": "sweep",
+  "frame": 165,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   360,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "dac1143fe47e987f6e6c7d9757348af4b3e5bef51dfc93760d10b8eac1282eff",
+  "cpu": 618484,
+  "raster": 488360,
+  "div": 4939
+ },
+ {
+  "stage": "sweep",
+  "frame": 166,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   368,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "19556dfc1fab6d05b4ddd86a0084d2a923846b3761aa5dcab248f6d1bca32859",
+  "cpu": 618876,
+  "raster": 479812,
+  "div": 4847
+ },
+ {
+  "stage": "sweep",
+  "frame": 167,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   376,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "58ca101cf946d46ea4b42db6c800f2fe5a40a9e1c9234ba5190693d16fd8b6dd",
+  "cpu": 607677,
+  "raster": 476912,
+  "div": 4773
+ },
+ {
+  "stage": "sweep",
+  "frame": 168,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   384,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "33cd5095bbc00f5e0dbe9ace655357be102625be86c8c08ed6db0f08d09609aa",
+  "cpu": 611226,
+  "raster": 469756,
+  "div": 4734
+ },
+ {
+  "stage": "sweep",
+  "frame": 169,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   392,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "aeaf4211d1f366a8d0944ef7114ee1630bba973c94f7329bb74d766fa90096d9",
+  "cpu": 600729,
+  "raster": 467812,
+  "div": 4677
+ },
+ {
+  "stage": "sweep",
+  "frame": 170,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   400,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "2b1395505f9119fb935fe5c0bf4b49c98b8504afe1636096ca83a0611ced4499",
+  "cpu": 605062,
+  "raster": 461484,
+  "div": 4631
+ },
+ {
+  "stage": "sweep",
+  "frame": 171,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   408,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "87b77794d0d44a986d6a4e45587677da7db1188964fa45c4b559f6dceb33d5a1",
+  "cpu": 598852,
+  "raster": 460204,
+  "div": 4619
+ },
+ {
+  "stage": "sweep",
+  "frame": 172,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   416,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "deec9e45c9fc713f0416834fc3be85ad101bace89246515cd3e8d39dfaf07fde",
+  "cpu": 613805,
+  "raster": 456324,
+  "div": 4697
+ },
+ {
+  "stage": "sweep",
+  "frame": 173,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   424,
+   1,
+   0,
+   328,
+   0,
+   2
+  ],
+  "hash": "2f496466c99926a60ca6eaef38fb05a84a0604324a56af61048f15fa59068e36",
+  "cpu": 623581,
+  "raster": 457884,
+  "div": 4852
+ },
+ {
+  "stage": "sweep",
+  "frame": 174,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   432,
+   1,
+   0,
+   326,
+   0,
+   2
+  ],
+  "hash": "58b5368c7d777d43ea9b87d561e5ffa469564aaa6bdf54d2bdf2a7ede6dfea35",
+  "cpu": 649676,
+  "raster": 462648,
+  "div": 5062
+ },
+ {
+  "stage": "sweep",
+  "frame": 175,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   440,
+   1,
+   0,
+   311,
+   0,
+   2
+  ],
+  "hash": "836a1eed62cae03160eb2054c9db8f923dc2c2500f3bb772ac8bfd515b9f4af6",
+  "cpu": 670151,
+  "raster": 472936,
+  "div": 5344
+ },
+ {
+  "stage": "sweep",
+  "frame": 176,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   448,
+   1,
+   0,
+   295,
+   0,
+   2
+  ],
+  "hash": "735834ab16aabc2daef2f7d9979d52eea5ddb3a5166eaba72381ba33a089a8b7",
+  "cpu": 690538,
+  "raster": 470852,
+  "div": 5475
+ },
+ {
+  "stage": "sweep",
+  "frame": 177,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   456,
+   1,
+   0,
+   279,
+   0,
+   2
+  ],
+  "hash": "9392fc43b55e8fd4276cab2e8ae3505f08ac67ea926bdd6cec76a0137833aa22",
+  "cpu": 697807,
+  "raster": 474952,
+  "div": 5627
+ },
+ {
+  "stage": "sweep",
+  "frame": 178,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   464,
+   1,
+   0,
+   261,
+   0,
+   2
+  ],
+  "hash": "8cf0db09551e601b32f3642fae481fdcc1bc4d0ac6f1ce054ff68d80a2403cdf",
+  "cpu": 731524,
+  "raster": 476860,
+  "div": 5927
+ },
+ {
+  "stage": "sweep",
+  "frame": 179,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   472,
+   1,
+   0,
+   244,
+   0,
+   2
+  ],
+  "hash": "f76ffd477faf08471424bf1b3f0134d4614c43d2bc22cdced4d0f5b5e633023f",
+  "cpu": 751830,
+  "raster": 481300,
+  "div": 6210
+ },
+ {
+  "stage": "sweep",
+  "frame": 180,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   480,
+   1,
+   0,
+   226,
+   0,
+   2
+  ],
+  "hash": "56fbf70b43cc101cc7546d9a495523783c61b361f682eef0a8396174858ce074",
+  "cpu": 772452,
+  "raster": 476180,
+  "div": 6360
+ },
+ {
+  "stage": "sweep",
+  "frame": 181,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   488,
+   1,
+   0,
+   207,
+   0,
+   2
+  ],
+  "hash": "60899a356df93b57d46fc672718f40d963b1d9f25105cdba58d2213af431f417",
+  "cpu": 762619,
+  "raster": 476340,
+  "div": 6332
+ },
+ {
+  "stage": "sweep",
+  "frame": 182,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   496,
+   1,
+   0,
+   189,
+   0,
+   2
+  ],
+  "hash": "3f58c25f7fd67528befed560b4e0d4b0528d0ad836164788fe2d87d2268c4dd0",
+  "cpu": 763290,
+  "raster": 472684,
+  "div": 6294
+ },
+ {
+  "stage": "sweep",
+  "frame": 183,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   504,
+   1,
+   0,
+   170,
+   0,
+   2
+  ],
+  "hash": "292dc3a5ad4c8be5f8bda8a17e68b9143e04cb39a244fa7f6006a0dbd3f18778",
+  "cpu": 754231,
+  "raster": 472684,
+  "div": 6281
+ },
+ {
+  "stage": "sweep",
+  "frame": 184,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   512,
+   1,
+   0,
+   151,
+   0,
+   2
+  ],
+  "hash": "9583790070d51e0ae5111fb430027b47b190bb8f500facf8e2221a84737ce1e4",
+  "cpu": 744302,
+  "raster": 473120,
+  "div": 6117
+ },
+ {
+  "stage": "sweep",
+  "frame": 185,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   520,
+   1,
+   0,
+   132,
+   0,
+   2
+  ],
+  "hash": "566ad04f14e5fc18a05ee4519be1f66778d6b78cc56eb24e982073226179a960",
+  "cpu": 717687,
+  "raster": 477744,
+  "div": 5929
+ },
+ {
+  "stage": "sweep",
+  "frame": 186,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   528,
+   1,
+   0,
+   114,
+   0,
+   2
+  ],
+  "hash": "4b7d45778bf867cca1b837e4ae0cfebef7d7ea5d68f82df8f7ce53ceaea8fa2d",
+  "cpu": 705845,
+  "raster": 477376,
+  "div": 5745
+ },
+ {
+  "stage": "sweep",
+  "frame": 187,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   536,
+   1,
+   0,
+   95,
+   0,
+   2
+  ],
+  "hash": "56bb8679ff67d85cad61cbd4d3766dd924eac7c61a0d8d82ec3e9435be606871",
+  "cpu": 688870,
+  "raster": 480980,
+  "div": 5632
+ },
+ {
+  "stage": "sweep",
+  "frame": 188,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   544,
+   1,
+   0,
+   77,
+   0,
+   2
+  ],
+  "hash": "bb0b1fa2052ba14e83a27785e838d381a0d8ee3cb4816293866d5610936774a1",
+  "cpu": 691331,
+  "raster": 481720,
+  "div": 5597
+ },
+ {
+  "stage": "sweep",
+  "frame": 189,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   552,
+   1,
+   0,
+   60,
+   0,
+   2
+  ],
+  "hash": "44f0bc0e82e29d3eaa0bece743315ea766df512531b4d792ea0d26dec55cbcb9",
+  "cpu": 672997,
+  "raster": 484844,
+  "div": 5468
+ },
+ {
+  "stage": "sweep",
+  "frame": 190,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   560,
+   1,
+   0,
+   43,
+   0,
+   2
+  ],
+  "hash": "8c5371b99efdddd4c09ccf198232a1005050d8921c10fcc0cfd2cf5d9d8d82d0",
+  "cpu": 656083,
+  "raster": 480248,
+  "div": 5213
+ },
+ {
+  "stage": "sweep",
+  "frame": 191,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   568,
+   1,
+   0,
+   27,
+   0,
+   2
+  ],
+  "hash": "08306f56f1a54c33f44a193cceda2f0b45f6f97f8a3f9ba1244bf335e84856f3",
+  "cpu": 629437,
+  "raster": 479928,
+  "div": 5007
+ },
+ {
+  "stage": "sweep",
+  "frame": 192,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   576,
+   1,
+   0,
+   11,
+   0,
+   2
+  ],
+  "hash": "26042c5f95d6f25b72e2b75e5b72feb7e65ce0d21798055cac6dcf3b056fc296",
+  "cpu": 622567,
+  "raster": 470360,
+  "div": 4858
+ },
+ {
+  "stage": "sweep",
+  "frame": 193,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   584,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "46a8218814bba52fbdccfb9537a0ecd4c4bb89b7911902d3a45f35db5ecdfcf7",
+  "cpu": 602437,
+  "raster": 463400,
+  "div": 4688
+ },
+ {
+  "stage": "sweep",
+  "frame": 194,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   592,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "978377a9913ac2f07be7a2fe9d7ef9497aceb882365faf6f3263c226d9278ec0",
+  "cpu": 578314,
+  "raster": 445724,
+  "div": 4333
+ },
+ {
+  "stage": "sweep",
+  "frame": 195,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   600,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "64c2e9934e1b0d65ff85d036dac4cc8852d68de01abc53d6e8e2d03d6acca5f0",
+  "cpu": 545729,
+  "raster": 435120,
+  "div": 4042
+ },
+ {
+  "stage": "sweep",
+  "frame": 196,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   608,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "7d7dacc450545b20d7b743ba049dd0bab9cf7847b80cd8ee694753e955ed9acc",
+  "cpu": 535931,
+  "raster": 433764,
+  "div": 3891
+ },
+ {
+  "stage": "sweep",
+  "frame": 197,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   616,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "3046488a1f620b6f0c6985b9cd798660385b817c081de356a205392a59e23048",
+  "cpu": 521133,
+  "raster": 443220,
+  "div": 3820
+ },
+ {
+  "stage": "sweep",
+  "frame": 198,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   624,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "6c9ab5e21463bba9871a8fea4a2b86be018dbcc14b13e5dcdfb9304856146021",
+  "cpu": 530600,
+  "raster": 449664,
+  "div": 3873
+ },
+ {
+  "stage": "sweep",
+  "frame": 199,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   632,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "9c678dc4bb55f9b8743f54c88a41bb30d3c1649202e395c6b0e57320e52c53b5",
+  "cpu": 526600,
+  "raster": 461816,
+  "div": 3946
+ },
+ {
+  "stage": "sweep",
+  "frame": 200,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   640,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "a459c27cc622814c88e02e5b8c000366957f281a55bf93e3efdc6e67b5515904",
+  "cpu": 541971,
+  "raster": 469212,
+  "div": 4009
+ },
+ {
+  "stage": "sweep",
+  "frame": 201,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   648,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "434589f37281a2dd7747b7e296a001fab76fceb60b093459f1cc58533a0921f1",
+  "cpu": 539440,
+  "raster": 482120,
+  "div": 4065
+ },
+ {
+  "stage": "sweep",
+  "frame": 202,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   656,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "899f677b1612351c8327d1ed8c207b28da4f50a0c27e8f9dc21787017c473bfd",
+  "cpu": 551205,
+  "raster": 492588,
+  "div": 4145
+ },
+ {
+  "stage": "sweep",
+  "frame": 203,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   664,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "7c669c408b1a8008c501ba86a4248a310982a5d3c32813694e434876b2d72d35",
+  "cpu": 551303,
+  "raster": 508092,
+  "div": 4241
+ },
+ {
+  "stage": "sweep",
+  "frame": 204,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   672,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "c435ace4de133dadb1dafb96d333b1abf632311a2dbec8fe1bb6c4df4b1e6818",
+  "cpu": 552389,
+  "raster": 516516,
+  "div": 4197
+ },
+ {
+  "stage": "sweep",
+  "frame": 205,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   680,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "4dbcf92b80f42b5dd89983be88cfa0e24be21d130af280d93f7feb22d5e07437",
+  "cpu": 538849,
+  "raster": 527588,
+  "div": 4140
+ },
+ {
+  "stage": "sweep",
+  "frame": 206,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   688,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "9ae9028e924f250d39c83da08f52132f9dddbdf26310187cc0d71350f5299617",
+  "cpu": 529267,
+  "raster": 527848,
+  "div": 3990
+ },
+ {
+  "stage": "sweep",
+  "frame": 207,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   696,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "63c33c077b3c1240f744254abc424eb82729f03b400ac26ff7f66a43c7d345e7",
+  "cpu": 503206,
+  "raster": 526188,
+  "div": 3761
+ },
+ {
+  "stage": "sweep",
+  "frame": 208,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   704,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "e97e2e6d809c3fc002b5ff82fc9de60c46ab2ea2cc11d2b5160aaa466aaeb4b5",
+  "cpu": 498181,
+  "raster": 524552,
+  "div": 3649
+ },
+ {
+  "stage": "sweep",
+  "frame": 209,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   712,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "6d3d3993eb9cabfca85c3901b5257b7733a7a98f3d23055d4934542e109255be",
+  "cpu": 476717,
+  "raster": 523484,
+  "div": 3477
+ },
+ {
+  "stage": "sweep",
+  "frame": 210,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   720,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "13817f2a823f2a03f3d25e9beb47be077a0b0fd09ddc978c332bf2f86d6e6549",
+  "cpu": 452893,
+  "raster": 510408,
+  "div": 3133
+ },
+ {
+  "stage": "sweep",
+  "frame": 211,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   728,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "d8311048099be065d3ee5007edd40d9b32b873d09324e4d321b2e9ec2379e3f8",
+  "cpu": 412396,
+  "raster": 496492,
+  "div": 2747
+ },
+ {
+  "stage": "sweep",
+  "frame": 212,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   736,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "8fe70cbbaf7f6d72a487d745e08f00cd98476df632cb35f026325a6923c2a12b",
+  "cpu": 394506,
+  "raster": 484052,
+  "div": 2461
+ },
+ {
+  "stage": "sweep",
+  "frame": 213,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   744,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "f9b5426ff17b64028982184df3ad662bb776cf3ddf7e7ed4a9e0b39cd527c9fe",
+  "cpu": 387944,
+  "raster": 477828,
+  "div": 2432
+ },
+ {
+  "stage": "sweep",
+  "frame": 214,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   752,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "f57eba41166fa13f37c205e1f8ffff1d4aa032326497b91a5c40172b5e190b74",
+  "cpu": 406148,
+  "raster": 478760,
+  "div": 2551
+ },
+ {
+  "stage": "sweep",
+  "frame": 215,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   760,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "580d960a4ba230e962f191452883832148605190faafacd38c52073981b7d6ba",
+  "cpu": 409166,
+  "raster": 486008,
+  "div": 2660
+ },
+ {
+  "stage": "sweep",
+  "frame": 216,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   768,
+   1,
+   0,
+   0,
+   0,
+   2
+  ],
+  "hash": "923e571c4e85222dafaca816146f444be6a2b35280d385543676b20e66e3bf05",
+  "cpu": 425740,
+  "raster": 490064,
+  "div": 2773
+ },
+ {
+  "stage": "sweep",
+  "frame": 217,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   776,
+   1,
+   0,
+   6,
+   0,
+   2
+  ],
+  "hash": "25095c54d97e6ca57bdb13f446fa821c9e4f838acf4266362e9f34b2d1faa349",
+  "cpu": 426735,
+  "raster": 494932,
+  "div": 2851
+ },
+ {
+  "stage": "sweep",
+  "frame": 218,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   784,
+   0,
+   0,
+   21,
+   20,
+   0
+  ],
+  "hash": "7625cee6ffb01097a75f56fbc33706be9ada5e5ca060ca993288cf050c239d32",
+  "cpu": 435836,
+  "raster": 491300,
+  "div": 2946
+ },
+ {
+  "stage": "sweep",
+  "frame": 219,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   792,
+   0,
+   0,
+   37,
+   40,
+   0
+  ],
+  "hash": "15bb4ab94224559bd3cfdc6cb7da97e16e51e919929c37b468dffd9a122978a3",
+  "cpu": 435368,
+  "raster": 495032,
+  "div": 3003
+ },
+ {
+  "stage": "sweep",
+  "frame": 220,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   800,
+   0,
+   0,
+   54,
+   60,
+   0
+  ],
+  "hash": "0c0e1673b7a882ef41037ab7f376f3af47cce8ed5b17717fd5f5717ac4d113d1",
+  "cpu": 447316,
+  "raster": 493616,
+  "div": 3054
+ },
+ {
+  "stage": "sweep",
+  "frame": 221,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   808,
+   0,
+   0,
+   71,
+   80,
+   0
+  ],
+  "hash": "ce0f19763b173c62d80d9b3d414bcf8a8b69c97081f31e53ebc61603c41467f8",
+  "cpu": 446104,
+  "raster": 493736,
+  "div": 3086
+ },
+ {
+  "stage": "sweep",
+  "frame": 222,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   816,
+   0,
+   0,
+   89,
+   100,
+   0
+  ],
+  "hash": "b6d050d51a0b3daaab981be3d0a8e2adb512fd2942120bf63b3bad335cfb2637",
+  "cpu": 455430,
+  "raster": 486636,
+  "div": 3094
+ },
+ {
+  "stage": "sweep",
+  "frame": 223,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   824,
+   0,
+   0,
+   107,
+   120,
+   0
+  ],
+  "hash": "f9aec018180c46d53a558cb650d121fbef5d17949f3fb3c87d112ff3c080e894",
+  "cpu": 442792,
+  "raster": 487388,
+  "div": 3080
+ },
+ {
+  "stage": "sweep",
+  "frame": 224,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   832,
+   0,
+   0,
+   126,
+   140,
+   0
+  ],
+  "hash": "80ba1f359b3cb51f73902eeef015a0643470c320901080e37cc1f1cdec9f6d94",
+  "cpu": 451505,
+  "raster": 490436,
+  "div": 3129
+ },
+ {
+  "stage": "sweep",
+  "frame": 225,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   840,
+   0,
+   0,
+   145,
+   160,
+   0
+  ],
+  "hash": "4ec4293a1cd45907f78737e8564dc14b4176b7d4b403a6d5e56b367a96aabe55",
+  "cpu": 447461,
+  "raster": 499392,
+  "div": 3192
+ },
+ {
+  "stage": "sweep",
+  "frame": 226,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   848,
+   0,
+   0,
+   164,
+   180,
+   0
+  ],
+  "hash": "5773cd94cf8c9b625484541d007994bd9db18d89164061ad6a6191bb804052e8",
+  "cpu": 458154,
+  "raster": 504668,
+  "div": 3262
+ },
+ {
+  "stage": "sweep",
+  "frame": 227,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   856,
+   0,
+   0,
+   182,
+   200,
+   0
+  ],
+  "hash": "2ad38b279bdbf19bd2f40e6f4cdf233f7826850503b264af0de9c8bc16a6f69e",
+  "cpu": 457510,
+  "raster": 516548,
+  "div": 3346
+ },
+ {
+  "stage": "sweep",
+  "frame": 228,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   864,
+   0,
+   0,
+   201,
+   220,
+   0
+  ],
+  "hash": "53361ee031648de93582a2ac029f728c77a5d42f437e2c740975d2dd8e654b32",
+  "cpu": 462764,
+  "raster": 515464,
+  "div": 3352
+ },
+ {
+  "stage": "sweep",
+  "frame": 229,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   872,
+   0,
+   0,
+   220,
+   240,
+   0
+  ],
+  "hash": "ea019fafe394fc469f950832e4b424710abe50760a828a0c36fceb897027124d",
+  "cpu": 454734,
+  "raster": 515304,
+  "div": 3345
+ },
+ {
+  "stage": "sweep",
+  "frame": 230,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   880,
+   0,
+   0,
+   238,
+   260,
+   0
+  ],
+  "hash": "04c46858a979c5a54a18745d91aba81c6894a1a83defe84b064c3bed022d90d9",
+  "cpu": 459881,
+  "raster": 510992,
+  "div": 3338
+ },
+ {
+  "stage": "sweep",
+  "frame": 231,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   888,
+   0,
+   0,
+   256,
+   280,
+   0
+  ],
+  "hash": "95b6bd5e3d3bac984e8a9726d75c994e0a7b7cf9fda9e37d7588802023e762b4",
+  "cpu": 463251,
+  "raster": 511576,
+  "div": 3431
+ },
+ {
+  "stage": "sweep",
+  "frame": 232,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   896,
+   0,
+   0,
+   273,
+   300,
+   0
+  ],
+  "hash": "12a9441d4fca791caabb609655a87dd784a8ca6af0ad794cfbd6f454ba06431d",
+  "cpu": 470628,
+  "raster": 498516,
+  "div": 3416
+ },
+ {
+  "stage": "sweep",
+  "frame": 233,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   904,
+   0,
+   0,
+   290,
+   320,
+   0
+  ],
+  "hash": "06b0d81eb226b543a4147901eadc7915b97b3449b91cc884d3e7751aa4e10815",
+  "cpu": 467595,
+  "raster": 490128,
+  "div": 3422
+ },
+ {
+  "stage": "sweep",
+  "frame": 234,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   912,
+   0,
+   0,
+   306,
+   340,
+   0
+  ],
+  "hash": "4b314b0085bd847dd210081f7037de580512b88c355ed93403165ec4b7b4e1eb",
+  "cpu": 478061,
+  "raster": 478216,
+  "div": 3436
+ },
+ {
+  "stage": "sweep",
+  "frame": 235,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   920,
+   0,
+   0,
+   321,
+   360,
+   0
+  ],
+  "hash": "0992457aed248fae0cff80622c1b4b41928587326aee5f51f0cffce3ff23d500",
+  "cpu": 479562,
+  "raster": 472080,
+  "div": 3478
+ },
+ {
+  "stage": "sweep",
+  "frame": 236,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   928,
+   0,
+   0,
+   328,
+   380,
+   0
+  ],
+  "hash": "2727a8f77c2a495e10a03fe3300bb277882b7eaa5055e8d7f0e699fc531abfb1",
+  "cpu": 490920,
+  "raster": 461980,
+  "div": 3474
+ },
+ {
+  "stage": "sweep",
+  "frame": 237,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   936,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "5fdd569b2045ec5bd2cdc8b144137382a7ea56485b6ef4699fc28060b420b5fe",
+  "cpu": 498225,
+  "raster": 465784,
+  "div": 3581
+ },
+ {
+  "stage": "sweep",
+  "frame": 238,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   944,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "7b4bd1e26358cc72ac6761484c0eeab0bc81e186825491b5204473e172511667",
+  "cpu": 515505,
+  "raster": 470332,
+  "div": 3675
+ },
+ {
+  "stage": "sweep",
+  "frame": 239,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   952,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "f95e2f58da83e776dab696b66bfed07143e5e906e32831b80ba5f21558a3b2a9",
+  "cpu": 508544,
+  "raster": 477456,
+  "div": 3681
+ },
+ {
+  "stage": "sweep",
+  "frame": 240,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   960,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "67f6d0217b729894191874611a842dba1682d106c229fd08c15460406b321ed4",
+  "cpu": 513250,
+  "raster": 479368,
+  "div": 3660
+ },
+ {
+  "stage": "sweep",
+  "frame": 241,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   968,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "86fea84826ddac1339361b9258cf54e3c3b80a2585179f19e7e9b830f3fce2ff",
+  "cpu": 505101,
+  "raster": 483836,
+  "div": 3635
+ },
+ {
+  "stage": "sweep",
+  "frame": 242,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   976,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "57fe60198f888ce1cd021aa4bdf8e41a2d5db61de036775cf02ebb45aa7a2e72",
+  "cpu": 515544,
+  "raster": 489388,
+  "div": 3693
+ },
+ {
+  "stage": "sweep",
+  "frame": 243,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   984,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "5e0d74924f8ea18538a62ba43c3faa1b7ef5d0fb5b63136d50f0214a2e11e48d",
+  "cpu": 524331,
+  "raster": 505920,
+  "div": 3872
+ },
+ {
+  "stage": "sweep",
+  "frame": 244,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   992,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "9f239cc6d40c84fef7774aa52800ff4f214d1cbd6f9c9b775b1ee814ce86bf93",
+  "cpu": 550135,
+  "raster": 520004,
+  "div": 4113
+ },
+ {
+  "stage": "sweep",
+  "frame": 245,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   1000,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "ec7ba5030cc5e18abdffb49a603cd4340f5f4f7ea7af3544a6d5c34f0c881880",
+  "cpu": 553934,
+  "raster": 532572,
+  "div": 4252
+ },
+ {
+  "stage": "sweep",
+  "frame": 246,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   1008,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "0846ce3283283d8b3f8db40cc9da5b2238319993f4ffacfb95d0370d73e12f7a",
+  "cpu": 563898,
+  "raster": 531696,
+  "div": 4293
+ },
+ {
+  "stage": "sweep",
+  "frame": 247,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   1016,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "feea07d48fa061f4130d68a23dc711d171dedd3ae0c3278c76c18c89571f3744",
+  "cpu": 561827,
+  "raster": 531476,
+  "div": 4322
+ },
+ {
+  "stage": "sweep",
+  "frame": 248,
+  "pad": 129,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "008f2101e3f932100008f7e0c03f49b8730c12270b9f68e582ef2b45a95ee6c9",
+  "cpu": 568481,
+  "raster": 527256,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 249,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "97d96b3c33e34583d6c145e3693e8833b4e4605f25e709c0f232e1d112a395b3",
+  "cpu": 562044,
+  "raster": 529272,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 250,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "1bf549f4db3f0a6cd6aedd437eea258191aa0d3025fade558c0c9fbe3987b790",
+  "cpu": 562038,
+  "raster": 529256,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 251,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "1fb4c89b5536bccb4685c33000a23269225eac2febe95e120200c121f07e7729",
+  "cpu": 562037,
+  "raster": 529240,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 252,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "5ea75b852459c8be013ccd20520f9c2133f979b8ec845e6e29b0046679f7e6cf",
+  "cpu": 562038,
+  "raster": 529220,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 253,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "e468ade5159b46b200a4676bd27abe24fad55ea3abae7150a3ac50aebc85d38f",
+  "cpu": 562037,
+  "raster": 529200,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 254,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "029dc682288d5240acb26ee15bb63e6f0885de70bddffc538d88a80b2af7a46a",
+  "cpu": 562038,
+  "raster": 529188,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 255,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "47dc93588a77e16f17bb43b9611821bd803f3f7d394982ce8e714e7b94579d02",
+  "cpu": 562037,
+  "raster": 529180,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 256,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "fe4bd07e409ed8ad220ff85014c24c5df58cb6bcbf94e7ca018d8fbf7f334a2b",
+  "cpu": 562036,
+  "raster": 529176,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 257,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "23ff3162b6b52ead3548a9d7b7f809c4258087f718e4fb8d9d07c0a738443231",
+  "cpu": 562036,
+  "raster": 529192,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 258,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "7372e77ddf3e1801ba46857ac0943b6eda75dac7e09c6886af00c9273eed3a9d",
+  "cpu": 562035,
+  "raster": 529180,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 259,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   328,
+   400,
+   0
+  ],
+  "hash": "4e3a45ab61eabb5aed550474a9a165cb2554117bd4bad5527a3eb7eea3a458f9",
+  "cpu": 562036,
+  "raster": 529188,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 260,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   316,
+   400,
+   0
+  ],
+  "hash": "c1a134c98811682a169eefd07199d4ca7f03ae3c085949c14dafbf3501122288",
+  "cpu": 562036,
+  "raster": 529204,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 261,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   300,
+   400,
+   0
+  ],
+  "hash": "08060c84c6e3462445956558cae7fb10abda38393a10ee3ca077c1de275915ff",
+  "cpu": 562036,
+  "raster": 529224,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 262,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   284,
+   400,
+   0
+  ],
+  "hash": "982822382ec0648113c7430d4b2f8bca9b597efb6dbea01680355376e88ef85c",
+  "cpu": 562036,
+  "raster": 529252,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 263,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   267,
+   400,
+   0
+  ],
+  "hash": "b867354f2731f32dd2ca9204b947fbf1a712491713329d068d89facd861aaec9",
+  "cpu": 562036,
+  "raster": 529280,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 264,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   250,
+   400,
+   0
+  ],
+  "hash": "2cfa5e172bd75ceb3919367ee359db3059f1500162c55387b0ac6449dbb82129",
+  "cpu": 562037,
+  "raster": 529304,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 265,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   232,
+   400,
+   0
+  ],
+  "hash": "179f6bf37956b0d1fa8c85868e725321f9d258e3c47a59254e2ce834ee8e1aeb",
+  "cpu": 562037,
+  "raster": 529328,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 266,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   213,
+   400,
+   0
+  ],
+  "hash": "b90f0055f96c62b71bf891db099626aff27149a431345882a791844fee410162",
+  "cpu": 562038,
+  "raster": 529356,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 267,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   195,
+   400,
+   0
+  ],
+  "hash": "6145c9209b6ff466ca3bd2816a5f95ad7e3e709ac0a99c6d9b8a81356e76fdc1",
+  "cpu": 562037,
+  "raster": 529376,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 268,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   176,
+   400,
+   0
+  ],
+  "hash": "d3348604e74df05e586e13cdeac03c1c89fc5d499385edca1def91a86243c6ae",
+  "cpu": 562037,
+  "raster": 529392,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 269,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   157,
+   400,
+   0
+  ],
+  "hash": "5faf9a2218ccb4ecae7c2f97d134a2156158e99471f643cf3fef3b8cf9374def",
+  "cpu": 562038,
+  "raster": 529400,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 270,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   138,
+   400,
+   0
+  ],
+  "hash": "c1439e7a68762014c298ddf196eba81ef4e10e7238c774579a92a89daf0faa92",
+  "cpu": 562038,
+  "raster": 529416,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 271,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   120,
+   400,
+   0
+  ],
+  "hash": "986da636335aca70d35387b07c7fd96b5d016909fdd255e67900b869a292095d",
+  "cpu": 562038,
+  "raster": 529436,
+  "div": 4320
+ },
+ {
+  "stage": "open",
+  "frame": 272,
+  "pad": 0,
+  "state": [
+   2884,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   101,
+   400,
+   0
+  ],
+  "hash": "e7f6d4709e80c3a844d6d65d0c98ceac1c376f2de7c32992e7e8c7b17f297d12",
+  "cpu": 562038,
+  "raster": 529440,
+  "div": 4320
+ },
+ {
+  "stage": "escape",
+  "frame": 273,
+  "pad": 16,
+  "state": [
+   2928,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   83,
+   400,
+   0
+  ],
+  "hash": "2614d3e8a485542fa8c89392595bc99a02b9fadc3740ff6408f5fbb84498db05",
+  "cpu": 549704,
+  "raster": 528832,
+  "div": 4189
+ },
+ {
+  "stage": "escape",
+  "frame": 274,
+  "pad": 16,
+  "state": [
+   2972,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   66,
+   400,
+   0
+  ],
+  "hash": "ca649865b3cc88c99ebcd22668b4ed5caebf7ee716b6ed60ad440e4a6eaa3f3a",
+  "cpu": 544600,
+  "raster": 528260,
+  "div": 4129
+ },
+ {
+  "stage": "escape",
+  "frame": 275,
+  "pad": 16,
+  "state": [
+   3016,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   48,
+   400,
+   0
+  ],
+  "hash": "423ca01e5faaadeaaa245bdfc904c33766a63b8c55485631dca9d03b53bd12c2",
+  "cpu": 543223,
+  "raster": 527984,
+  "div": 4098
+ },
+ {
+  "stage": "escape",
+  "frame": 276,
+  "pad": 16,
+  "state": [
+   3060,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   32,
+   400,
+   0
+  ],
+  "hash": "c09e5237e53aea791388252143c7db6fe2449f373189a8780e69e7a71e676ca4",
+  "cpu": 526303,
+  "raster": 526716,
+  "div": 3918
+ },
+ {
+  "stage": "escape",
+  "frame": 277,
+  "pad": 16,
+  "state": [
+   3104,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   16,
+   400,
+   0
+  ],
+  "hash": "4b0e328473ed0520850b03299011703f01881df692a737562f872b44abdee9ba",
+  "cpu": 507540,
+  "raster": 522844,
+  "div": 3802
+ },
+ {
+  "stage": "escape",
+  "frame": 278,
+  "pad": 16,
+  "state": [
+   3148,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   1,
+   400,
+   0
+  ],
+  "hash": "a4c0201bd6a8d06a02a5933a8cb56fa38f2724d315c728408f02f4826d0e6154",
+  "cpu": 492245,
+  "raster": 515944,
+  "div": 3626
+ },
+ {
+  "stage": "escape",
+  "frame": 279,
+  "pad": 16,
+  "state": [
+   3192,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "51402941df51d84ee26517b04d9761b2f172d3a082ad2924d21baf01293111e6",
+  "cpu": 476209,
+  "raster": 506308,
+  "div": 3441
+ },
+ {
+  "stage": "escape",
+  "frame": 280,
+  "pad": 16,
+  "state": [
+   3236,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "e76d8655ce9e38640dfa2d07073c2002e8451f7ac09b838a7f070c373310c2be",
+  "cpu": 475418,
+  "raster": 508804,
+  "div": 3431
+ },
+ {
+  "stage": "escape",
+  "frame": 281,
+  "pad": 16,
+  "state": [
+   3280,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "50bda317931e7f3a670756e09809cc72ba67c9f34d901e8d2a8536ebf84a9dd2",
+  "cpu": 467262,
+  "raster": 509940,
+  "div": 3365
+ },
+ {
+  "stage": "escape",
+  "frame": 282,
+  "pad": 16,
+  "state": [
+   3324,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "38fcbab169eac6e0e68141a72811bc4eaef3d3253a5021fc185826036bb6b382",
+  "cpu": 469254,
+  "raster": 513584,
+  "div": 3392
+ },
+ {
+  "stage": "escape",
+  "frame": 283,
+  "pad": 16,
+  "state": [
+   3368,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "fc01e1443034868df815c00abd0b87d1d04c4d45be12519a4e2edd4d19e21d8c",
+  "cpu": 464169,
+  "raster": 519032,
+  "div": 3448
+ },
+ {
+  "stage": "escape",
+  "frame": 284,
+  "pad": 16,
+  "state": [
+   3412,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "abd127fa696652c51921728d27c5a985dcd99e2782be73a40e123c1e3567c12e",
+  "cpu": 467327,
+  "raster": 524416,
+  "div": 3492
+ },
+ {
+  "stage": "escape",
+  "frame": 285,
+  "pad": 16,
+  "state": [
+   3456,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "a48f2311154c7fc995df9161abc20c88c26ee20f2db7af8e9cb02d2743231e33",
+  "cpu": 471616,
+  "raster": 530968,
+  "div": 3550
+ },
+ {
+  "stage": "escape",
+  "frame": 286,
+  "pad": 16,
+  "state": [
+   3500,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "c66305e5a9ac1050302669f9c367d67139751d4f4b4472e156011d2de1dda643",
+  "cpu": 475185,
+  "raster": 531800,
+  "div": 3590
+ },
+ {
+  "stage": "escape",
+  "frame": 287,
+  "pad": 16,
+  "state": [
+   3544,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "a806db9db7ddde7e5f1f158a18dec820a5d1c1691d26a2b2ae843849f9059ecb",
+  "cpu": 482493,
+  "raster": 534920,
+  "div": 3675
+ },
+ {
+  "stage": "escape",
+  "frame": 288,
+  "pad": 16,
+  "state": [
+   3588,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "a811f4195394692426c78e797f55d13342090bfa05edf00ead3eace9cda82964",
+  "cpu": 480345,
+  "raster": 537556,
+  "div": 3757
+ },
+ {
+  "stage": "escape",
+  "frame": 289,
+  "pad": 16,
+  "state": [
+   3632,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "da8f42dbd68ef7da8425564cec982082c3fa051ae1de176af742ca8ec1724b84",
+  "cpu": 489248,
+  "raster": 537676,
+  "div": 3861
+ },
+ {
+  "stage": "escape",
+  "frame": 290,
+  "pad": 16,
+  "state": [
+   3676,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "9546370ca321c963ec71b54ee2c5890c201ccc07265b414425a814a9f8f771c3",
+  "cpu": 478605,
+  "raster": 532156,
+  "div": 3762
+ },
+ {
+  "stage": "escape",
+  "frame": 291,
+  "pad": 16,
+  "state": [
+   3720,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "f021c70b8d79e86e526dec0b5920ad83ba9cea07a21359c51378721f0f834df2",
+  "cpu": 486368,
+  "raster": 528072,
+  "div": 3859
+ },
+ {
+  "stage": "escape",
+  "frame": 292,
+  "pad": 16,
+  "state": [
+   3764,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "2228d06fe5e9e6da5c4f7dbc7c6c69b4706003bf84701cf5c6b8f1293a87026c",
+  "cpu": 489031,
+  "raster": 523056,
+  "div": 3888
+ },
+ {
+  "stage": "escape",
+  "frame": 293,
+  "pad": 16,
+  "state": [
+   3808,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "a7447c1d3040104e386efc0e547b17b5b1ed48bac4091c73b6c6ed178d04bf11",
+  "cpu": 494692,
+  "raster": 517616,
+  "div": 3952
+ },
+ {
+  "stage": "escape",
+  "frame": 294,
+  "pad": 16,
+  "state": [
+   3852,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "998fba3dc488bc35f34ea844f8e64b0498be0e62977bc3a9d60f455ccc15c071",
+  "cpu": 492176,
+  "raster": 509720,
+  "div": 4028
+ },
+ {
+  "stage": "escape",
+  "frame": 295,
+  "pad": 16,
+  "state": [
+   3896,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "d140984f3c01effabbb19bdcb7a98027d36b43030a6ef2cad0ceab43ce9c6f55",
+  "cpu": 503961,
+  "raster": 501856,
+  "div": 4163
+ },
+ {
+  "stage": "escape",
+  "frame": 296,
+  "pad": 16,
+  "state": [
+   3940,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "089a12de10dad3ad4ccbbd13784fcc9561ae222011607dd83d4aa9d8027b349d",
+  "cpu": 501400,
+  "raster": 495220,
+  "div": 4172
+ },
+ {
+  "stage": "escape",
+  "frame": 297,
+  "pad": 16,
+  "state": [
+   3984,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "84e895c76ec93c27c51744e8f88f09ded6e835afce03f8a2050aed37ec02c9e9",
+  "cpu": 520084,
+  "raster": 491572,
+  "div": 4391
+ },
+ {
+  "stage": "escape",
+  "frame": 298,
+  "pad": 16,
+  "state": [
+   4028,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "a2339b211127237044652d485dddb7c3f11cfc8374db4060dde70c0f5e8105ec",
+  "cpu": 515017,
+  "raster": 488692,
+  "div": 4323
+ },
+ {
+  "stage": "escape",
+  "frame": 299,
+  "pad": 16,
+  "state": [
+   4072,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "d50c434223d881fd63bf838ed86929ceca7f8c75e0c9ccefdab7c00082abc8ba",
+  "cpu": 508084,
+  "raster": 484444,
+  "div": 4231
+ },
+ {
+  "stage": "escape",
+  "frame": 300,
+  "pad": 16,
+  "state": [
+   4116,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "fe601a4ef0a3db0fafbf9b5b7987f2b98d86761b820096b2fb076c966f5498d8",
+  "cpu": 490952,
+  "raster": 479168,
+  "div": 4124
+ },
+ {
+  "stage": "escape",
+  "frame": 301,
+  "pad": 16,
+  "state": [
+   4160,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   0,
+   400,
+   0
+  ],
+  "hash": "281417576acf3f99992e10195b1f5c0392a860a295d9d45965a56c4e2b86f80f",
+  "cpu": 479855,
+  "raster": 473076,
+  "div": 3976
+ },
+ {
+  "stage": "escape",
+  "frame": 302,
+  "pad": 16,
+  "state": [
+   4204,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   1,
+   400,
+   0
+  ],
+  "hash": "b85b02a94e69c075d2a079a8d6e78af76db0b566adbe9c7cb6177320a4412cd3",
+  "cpu": 467123,
+  "raster": 466512,
+  "div": 3790
+ },
+ {
+  "stage": "escape",
+  "frame": 303,
+  "pad": 16,
+  "state": [
+   4248,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   16,
+   400,
+   0
+  ],
+  "hash": "a3b890730daa3064bd9e49d089f81b8a3b7cbdd7da2788fd8372fa6ce8503e05",
+  "cpu": 456944,
+  "raster": 459376,
+  "div": 3644
+ },
+ {
+  "stage": "escape",
+  "frame": 304,
+  "pad": 16,
+  "state": [
+   4292,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   32,
+   400,
+   0
+  ],
+  "hash": "ff2f3ceb0c509bdf3e377dc06288e64ed943d57babf0f8a519b042b0b0624996",
+  "cpu": 451699,
+  "raster": 451980,
+  "div": 3581
+ },
+ {
+  "stage": "escape",
+  "frame": 305,
+  "pad": 16,
+  "state": [
+   4336,
+   1920,
+   0,
+   0,
+   0,
+   0,
+   48,
+   400,
+   0
+  ],
+  "hash": "3648bcb1ea6a6acc108abed19c2e11d1463f0d839da21ae0e0991a8c5cda8a6d",
+  "cpu": 444708,
+  "raster": 442112,
+  "div": 3497
+ },
+ {
+  "stage": "escape",
+  "frame": 306,
+  "pad": 16,
+  "state": [
+   4380,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   66,
+   400,
+   0
+  ],
+  "hash": "cc50c4d2b81ea71a7ef18cf7628793ee5bd194bb9b98f6af012160e971f28382",
+  "cpu": 293040,
+  "raster": 448984,
+  "div": 1792
+ },
+ {
+  "stage": "escape",
+  "frame": 307,
+  "pad": 16,
+  "state": [
+   4424,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   83,
+   400,
+   0
+  ],
+  "hash": "c738c40b2f93073474445e113ba3d15d65730069aafd605a20e8a5e6970ad5e8",
+  "cpu": 282749,
+  "raster": 435336,
+  "div": 1673
+ },
+ {
+  "stage": "escape",
+  "frame": 308,
+  "pad": 16,
+  "state": [
+   4468,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   101,
+   400,
+   0
+  ],
+  "hash": "24ae927f19e9050256e37966e3a4fcfa2840cbf7980fbc0b1c0c2d3142182852",
+  "cpu": 265593,
+  "raster": 418660,
+  "div": 1486
+ },
+ {
+  "stage": "escape",
+  "frame": 309,
+  "pad": 16,
+  "state": [
+   4512,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   120,
+   400,
+   0
+  ],
+  "hash": "2aa5e2e406ff41d46f5656659f837f390bc8612c538fbfe471a9e344b5684d47",
+  "cpu": 258684,
+  "raster": 409292,
+  "div": 1409
+ },
+ {
+  "stage": "escape",
+  "frame": 310,
+  "pad": 16,
+  "state": [
+   4556,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   138,
+   400,
+   0
+  ],
+  "hash": "b3658c47354cff49a80450105eb830f77fdbd79abfdbb06f7caef595d718d1a7",
+  "cpu": 253330,
+  "raster": 402352,
+  "div": 1352
+ },
+ {
+  "stage": "escape",
+  "frame": 311,
+  "pad": 16,
+  "state": [
+   4600,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   157,
+   400,
+   0
+  ],
+  "hash": "1b87d9a13c405e5873ac687b55c1e0d91ba36e86ba40f5d66e40390a1dbae509",
+  "cpu": 246040,
+  "raster": 392936,
+  "div": 1273
+ },
+ {
+  "stage": "escape",
+  "frame": 312,
+  "pad": 16,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   176,
+   400,
+   0
+  ],
+  "hash": "7dbcda3f09db0668aabb6051cc260ae1b3664483fa44b0e67d895555b131630a",
+  "cpu": 226596,
+  "raster": 379428,
+  "div": 1161
+ },
+ {
+  "stage": "victory",
+  "frame": 313,
+  "pad": 0,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   195,
+   400,
+   0
+  ],
+  "hash": "84212dd5e612e7e949af0f5ab65cafabb054df9a4b10bf50fbf6bd4f994c7e4c",
+  "cpu": 226795,
+  "raster": 380800,
+  "div": 1161
+ },
+ {
+  "stage": "victory",
+  "frame": 314,
+  "pad": 0,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   213,
+   400,
+   0
+  ],
+  "hash": "90fbcbb7f7972a519cfdb6e543ddf1d30e7a5bc14ceeda5c6cecde9ef0924c50",
+  "cpu": 226796,
+  "raster": 380832,
+  "div": 1161
+ },
+ {
+  "stage": "victory",
+  "frame": 315,
+  "pad": 0,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   232,
+   400,
+   0
+  ],
+  "hash": "9487726fe617d5439a55748dfd410af82644016ea93f5a34c6a489517ad1efa0",
+  "cpu": 226796,
+  "raster": 380828,
+  "div": 1161
+ },
+ {
+  "stage": "victory",
+  "frame": 316,
+  "pad": 0,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   250,
+   400,
+   0
+  ],
+  "hash": "a9134806a1dc05ed6e1d50a54d8744ff4cb3fd362be37597c794feee1b6f51ef",
+  "cpu": 226796,
+  "raster": 380836,
+  "div": 1161
+ },
+ {
+  "stage": "victory",
+  "frame": 317,
+  "pad": 0,
+  "state": [
+   4644,
+   1920,
+   0,
+   0,
+   0,
+   1,
+   267,
+   400,
+   0
+  ],
+  "hash": "4cf127d177e890bfa994d8728f2b45293ebaf98e69f32133dc4d416be7cc3dc3",
+  "cpu": 226796,
+  "raster": 380848,
+  "div": 1161
+ }
+]

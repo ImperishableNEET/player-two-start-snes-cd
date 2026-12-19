@@ -200,3 +200,18 @@ Freedoom Phase 1 was verified byte-for-byte against the official [Freedoom 0.13.
 - The private working tree's history, saved build trees, private operational notes, handoff archives, logs and raw measurement artifacts. The public history starts here.
 - Large generated files are released separately. Regenerated Contract fixtures are local build products.
 - Browser runtime uses of `/home/web_user` in the unchanged upstream Emscripten loader refer to the emulated filesystem. Upstream names and contact addresses in required licence notices and upstream credits are retained as attribution. Personal workspace paths, private addresses and credentials are excluded.
+
+## v0.3.0 additions and replacements
+
+| File | Purpose |
+| --- | --- |
+| CHANGELOG.md | Release history and local test results |
+| doom-check/opaque_sprite.py | GPL Doom guest transform used by build.py |
+| tidebreak/mouse.js, tidebreak/mouse_test.py | Pointer controls and browser test |
+| tidebreak/schedule_mips.py | N32 branch-delay scheduler used by forge.py |
+| tidebreak/bench.py, tidebreak/compare.py | Timing and fixed replay tools |
+| tidebreak/precision/REPORT.md | Measurements and methodology |
+| tidebreak/precision/fixed-reference.json, tidebreak/precision/exit-reference.json | Original-demo verification hashes, input and guest telemetry |
+| tidebreak/release-fps.json | Timed release run |
+
+Updated in place: README.md, MANIFEST.md, doom-check/build.py, tidebreak/README.md, tidebreak/check.py, tidebreak/face.html, tidebreak/forge.py and tidebreak/tide.c. Pages replaces tidebreak.html. The release includes Tidebreak.html, Tidebreak.ptscd, Freedoom.html, freedoom-e1m1.ptscd, CD-TRACKS.json, RELEASE-NOTICES.zip and SHA256SUMS.txt. The original video and unchanged console demo assets remain on earlier releases. Commercial-map residency profiles and their generated data remain excluded.

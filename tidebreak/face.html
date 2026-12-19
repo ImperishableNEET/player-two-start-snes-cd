@@ -12,10 +12,25 @@ button,#start{background:#1a253e;color:#d5eeff;border:0;border-radius:0;font:700
 button:hover,#start:hover{background:#ffc475;color:black}
 footer{color:#97a9ca;font:12px monospace;padding:0;border:0}
 p{line-height:1.55;margin:6px 0}b{color:#ffc475}
+footer,#help,#meter,header small{font:600 14px/1.5 "Segoe UI",sans-serif;letter-spacing:.02em;text-transform:none}
+footer{flex-wrap:wrap;gap:8px;color:#e4ebfc}
+#meter{font-family:Consolas,monospace}
+main p{display:flex;flex-wrap:wrap;gap:4px 16px;color:#e1eafc;font:16px/1.6 "Segoe UI",sans-serif}
+main p b{font:700 16px Consolas,monospace} button,#start{font:700 15px "Segoe UI",sans-serif}
+@media(max-width:650px){header small{display:none}nav button{min-width:90px}}
+main p{gap:4px 12px;font-size:15px;margin:4px 0}
+main p b{letter-spacing:0;font-size:15px}
+@media(min-width:651px) and (max-height:810px){
+ header{padding-bottom:5px;margin-bottom:6px}
+ nav{margin:6px 0}
+ main p{line-height:1.35}
+ footer,#help,#meter{font-size:13px}
+}
 </style>
 <main><header><h1>TIDE<i>BREAK</i></h1><small>OFFSHORE DIVISION &nbsp; / &nbsp; SNES-CD</small></header>
 <div id="screen"><canvas height="224"></canvas><div id="msg">Reading disc…</div></div>
 <nav><button id="start">▶ START + AUDIO</button><button id="pause">Pause</button><button id="reset">Reset</button><button id="sound">Sound on</button><button id="full">Expand</button></nav>
-<p><b>W S</b> move &nbsp; <b>← →</b> turn &nbsp; <b>A D</b> strafe &nbsp; <b>SPACE</b> fire &nbsp; <b>E</b> jump</p>
+<p><span><b>W S / ↑ ↓</b> move</span><span><b>Q R / ← →</b> turn</span><span><b>A D</b> strafe</span><span><b>F / Z / CTRL</b> fire</span><span><b>E / SPACE</b> jump</span></p>
+<p><span id="mouse-help">Click view to capture mouse</span><span><b>MOVE</b> turn</span><span><b>LEFT</b> fire</span><span><b>RIGHT</b> jump</span></p>
 <footer><span id="help"></span><span id="meter"></span></footer>
 <div hidden id="hidden"></div></main>

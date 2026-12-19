@@ -179,6 +179,9 @@ def build(args):
         if args.accelerate:
             from raster import accelerate
             accelerate(src)
+            if args.campaign_stability:
+                from opaque_sprite import patch as apply_opaque_sprites
+                apply_opaque_sprites(src)
         if args.phase4 in ('walls', 'planes'):
             from phase4_engine import wall_setup
             wall_setup(src)

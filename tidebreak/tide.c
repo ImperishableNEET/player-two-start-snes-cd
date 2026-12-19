@@ -9,24 +9,43 @@ typedef uint32_t W;
 #define MIN(a,b) ((a)<(b)?(a):(b))
 #define MAX(a,b) ((a)>(b)?(a):(b))
 static union {
- struct {U pal[768],shade[9][256],sky[1024][128],sea[4096],tex[9][64][64],bot[64][64],gun[64][96],font[10][768],sound[3][4096];} a;
+ struct {U pal[768],shade[9][256],sky[1024][128],sea[4096],tex[9][64][64],bot[64][64],gun[64][128],panel[10][18][128],sound[3][4096];} a;
  U bytes[SECTORS*2048];
 } assets;
 #define A assets.a
 static U fb[200][320];
 typedef struct {W mode,dst,src,pal,len,u,v,du,dv;} Job;
 static Job jobs[128];
+// At most ten hits with a face, a horizontal surface and a reflection per ray.
+static Job walls[320*10*3];
+static int wallCount, skyline[320], wetline[320], water[20];
 static int n;
 static void flush(void){if(n){CMD(PTS_INDEXED_BATCH,ADD(jobs),n);n=0;}}
+// For d in [3,8192] and |a| < 524288 the strict upper Q32
+// reciprocal errs by less than 1/d. Negative exact multiples round
+// down one extra unit, so adding the sign bit gives truncation to zero.
+static inline int project(int a,int d){
+ if((unsigned)(d-3)>8189u)return a/d;
+ int m=(int)(reciprocal[d]+1);
+ return (int)(((int64_t)a*m)>>32)+(int)((W)a>>31);
+}
+static inline int delta(int r){
+ int d=ABS(r);
+ // |r| <= 4096 + 4096*160/161.
+ return d<2?1048576:(int)(reciprocal[d]>>12);
+}
+static inline int step64(int h){return h<=1024?(int)texStep[h]:(64<<16)/h;}
 static void column(int x,int top,int bottom,U*src,int shade,int log){
  if(bottom<=0||top>=200||bottom<=top)return;
- int step=(1<<(log+16))/(bottom-top),y=MAX(0,top);
- jobs[n++]=(Job){log<<8,ADD(&fb[y][x]),ADD(src),ADD(A.shade[shade]),MIN(bottom,200)-y,(y-top)*step,0,step,0};
- if(n==128)flush();
+ int step=step64(bottom-top),y=MAX(0,top);
+ walls[wallCount++]=(Job){log<<8,ADD(&fb[y][x]),ADD(src),ADD(A.shade[shade]),MIN(bottom,200)-y,(y-top)*step,0,step,0};
+
 }
-static void label(int x,int y,const char*s,int col){
- for(;*s;s++,x+=8)for(int j=0;j<10;j++)for(int i=0;i<8;i++)
- if(A.font[j][(*s-32)*8+i]){fb[y+j+1][x+i+1]=1;fb[y+j][x+i]=col;}
+static void badge(int x,int y,int index,int width){
+ for(int i=0;i<18;i++){
+  jobs[n++]=(Job){0x1701,ADD(&fb[y+i][x]),ADD(A.panel[index][i]),ADD(A.shade[0]),width,0,0,65536,0};
+  if(n==128)flush();
+ }
 }
 static int px=640,py=1920,z,eye=116,ang,dx,dy,t,gate,lift,remain=5,flash,won,vel,old,walking;
 static int bot[5][3]={{6,7,1},{11,5,1},{12,10,1},{4,12,1},{14,7,1}};
@@ -71,10 +90,10 @@ typedef struct {int d,end,h,l,mat,u,side;} Hit;
 static void cast(int x){
  int rx=dx-dy*(x-160)/161,ry=dy+dx*(x-160)/161;
  int ix=px>>8,iy=py>>8,sx=rx<0?-1:1,sy=ry<0?-1:1;
- int ax=1048576/MAX(1,ABS(rx)),ay=1048576/MAX(1,ABS(ry));
+ int ax=delta(rx),ay=delta(ry);
  int tx=(ax*(sx<0?(px&255):256-(px&255)))>>8,ty=(ay*(sy<0?(py&255):256-(py&255)))>>8;
  Hit hits[10];int k=0,dist=1,side=0;
- planes[x]=0;
+ planes[x]=0;int sky=101,wet=101;
  for(;;){
   Cell c=world[iy][ix];
   if(c.hi&&c.lo<c.hi){
@@ -86,21 +105,25 @@ static void cast(int x){
   if((unsigned)ix>=20||(unsigned)iy>=15)break;
  }
  while(k){
-  Hit h=hits[--k];int top=100+(eye-h.h)*161/h.d,boty=100+(eye-h.l)*161/h.d;
+  Hit h=hits[--k];int top=100+project((eye-h.h)*161,h.d),boty=100+project((eye-h.l)*161,h.d);
   int shade=MIN(7,(h.d>>9)+h.side*2);
-  int far=100+(eye-(eye>h.h?h.h:h.l))*161/MAX(1,h.end);
+  int far=100+project((eye-(eye>h.h?h.h:h.l))*161,MAX(1,h.end));
   // Mirror wall bands about the water plane.
-  int a=100+(eye+h.l)*161/h.d,b=100+(eye+h.h)*161/h.d;
+  int a=h.l?100+project((eye+h.l)*161,h.d):boty,b=100+project((eye+h.h)*161,h.d);
+  // A solid wall touching the horizon and its reflection cover [top,b).
+  if(!h.l&&top<=100){sky=MIN(sky,top);wet=MAX(wet,b);}
   if(a<200&&b>a){
    int ripple=(SIN(x*33+t*6)+SIN(x*13-t*9))>>10;
-   jobs[n++]=(Job){6<<8,ADD(&fb[a][x]),ADD(A.tex[h.mat][(h.u+ripple)&63]),ADD(A.shade[8]),MIN(b,200)-a,(64<<16)-1,0,-(64<<16)/(b-a),0};
-   if(n==128)flush();
+   walls[wallCount++]=(Job){6<<8,ADD(&fb[a][x]),ADD(A.tex[h.mat][(h.u+ripple)&63]),ADD(A.shade[8]),MIN(b,200)-a,(64<<16)-1,0,-step64(b-a),0};
+
   }
   if(eye>h.h)column(x,far,top,A.tex[3][h.u],shade,6);
   if(eye<h.l)column(x,boty,far,A.tex[3][h.u],6,6);
   column(x,top,boty,A.tex[h.mat][h.u],shade,6);
   clips[x][planes[x]++]=(Clip){h.d,MIN(top,far),MAX(boty,far)};
  }
+ skyline[x]=sky;wetline[x]=wet;
+ water[x>>4]=MIN(water[x>>4],wet);
 }
 static int target,burst,boomy;
 static void drones(void){
@@ -118,11 +141,28 @@ static void drones(void){
   int d=ds[i],cx=xs[i],id=order[i],s=MIN(176,32000/d);
   int cy=100+(eye-125-(SIN(t*6+id*234)>>8))*161/d;
   int l=cx-s/2,b=cy-s/2;
-  for(int x=MAX(0,l);x<MIN(320,l+s);x++){
-   int u=(x-l)*64/s;
-   for(int y=MAX(0,b);y<MIN(200,b+s);y++){
-    if(!visible(x,y,d))continue;
-    U c=A.bot[(y-b)*64/s][u];if(c)fb[y][x]=c;
+  if(l+s<=0||l>=320||b+s<=0||b>=200)continue;
+  // Scale opaque source intervals with integer ceiling bounds.
+  int step=((64<<16)+s-1)/s;
+  for(unsigned run=0;run<sizeof droneRuns/3;run++){
+   const U *r=droneRuns[run];
+   int u=r[0],left=l+((u*s+63)>>6),right=l+(((u+1)*s+63)>>6);
+   int y0=MAX(0,b+((r[1]*s+63)>>6)),y1=MIN(200,b+((r[2]*s+63)>>6));
+   if(y0>=y1)continue;
+   for(int x=MAX(0,left);x<MIN(320,right);x++){
+    int start=y0;
+    while(start<y1){
+     int end=y1,next=y1;
+     for(int j=planes[x]-1;j>=0;j--){
+      Clip c=clips[x][j];if(c.d>=d)break;
+      if(c.y1>start&&c.y0<end){end=c.y0;next=c.y1;}
+     }
+     if(end>start){
+      jobs[n++]=(Job){6<<8,ADD(&fb[start][x]),ADD(A.bot[u]),ADD(A.shade[0]),end-start,(start-b)*step,0,step,0};
+      if(n==128)flush();
+     }
+     start=next;
+    }
    }
   }
   if(ABS(cx-160)<MAX(12,s/3)&&visible(160,cy,d)&&cy>=0&&cy<200){target=id;if(!burst)boomy=cy;}
@@ -148,28 +188,50 @@ static void turbines(void){
  }
 }
 static void render(void){
- // Perspective water spans, with a moving sun path in world space.
- for(int y=101;y<200;y++){
-  int d=eye*161/(y-100),du=-dy*d/40,dv=dx*d/40;
-  jobs[n++]=(Job){1,ADD(fb[y]),ADD(A.sea),ADD(A.shade[MIN(7,d>>9)]),320,
-   (px<<14)+dx*d*4-160*du+t*3600,(py<<14)+dy*d*4-160*dv+SIN(y*19+t*4)*32,du,dv};
+ wallCount=0;
+ for(int i=0;i<20;i++)water[i]=200;
+ for(int x=0;x<320;x++)cast(x);
+ // Only omit complete 16-column bands. Keep UVs anchored at screen x=0.
+ // Adjacent rows share their visible intervals until the next band opens.
+ for(int y=101;y<200;){
+  int starts[10],ends[10],runs=0,limit=200;
+  for(int i=0;i<20;){
+   if(water[i]>y){limit=MIN(limit,water[i]);i++;continue;}
+   starts[runs]=i*16;
+   do{i++;}while(i<20&&water[i]<=y);
+   ends[runs++]=i*16;
+  }
+  if(!runs){y=limit;continue;}
+  for(;y<limit;y++){
+   int d=project(eye*161,y-100),du=-dy*d/40,dv=dx*d/40;
+   W u=(px<<14)+dx*d*4-160*du+t*3600,v=(py<<14)+dy*d*4-160*dv+SIN(y*19+t*4)*32;
+   for(int i=0;i<runs;i++){
+    int x=starts[i];
+    jobs[n++]=(Job){1,ADD(&fb[y][x]),ADD(A.sea),ADD(A.shade[MIN(7,d>>9)]),ends[i]-x,
+     u+x*du,v+x*dv,du,dv};
+    if(n==128)flush();
+   }
+  }
  }
  flush();
  for(int x=0;x<320;x++){
   int a=(ang+az[x])&1023;
-  jobs[n++]=(Job){7<<8,ADD(&fb[0][x]),ADD(A.sky[a]),ADD(A.shade[0]),101,0,0,65536,0};
+  if(skyline[x]>0)jobs[n++]=(Job){7<<8,ADD(&fb[0][x]),ADD(A.sky[a]),ADD(A.shade[0]),skyline[x],0,0,65536,0};
   if(n==128)flush();
   int arc=ABS(a-52);
   if(arc<40){
    int len=MIN(99,MAX(4,85-arc*2+(SIN(x*57+t*6)>>8)));
-   jobs[n++]=(Job){7<<8,ADD(&fb[101][x]),ADD(A.sky[(a+(SIN(x*101+t*7)>>10))&1023]),ADD(A.shade[8]),len,100<<16,0,-65536,0};
+   int first=wetline[x];
+   if(first<101+len)jobs[n++]=(Job){7<<8,ADD(&fb[first][x]),ADD(A.sky[(a+(SIN(x*101+t*7)>>10))&1023]),ADD(A.shade[8]),101+len-first,(201-first)<<16,0,-65536,0};
   }
   if(n==128)flush();
  }
  flush();
  turbines();
- for(int x=0;x<320;x++)cast(x);
- flush();drones();
+ for(int i=0;i<wallCount;i+=128){
+  CMD(PTS_INDEXED_BATCH,ADD(&walls[i]),MIN(128,wallCount-i));
+ }
+ flush();drones();flush();
  if(burst>0){
   int age=24-burst;
   for(int i=0;i<54;i++){
@@ -189,24 +251,28 @@ static void render(void){
  }
  fb[174][25]=fb[173][25]=fb[174][24]=fb[174][26]=63;
  int sway=walking?SIN(t*14)>>9:0;
- for(int y=0;y<64;y++)for(int x=0;x<96;x++){
-  U c=A.gun[y][x];int v=y+144+(flash?6:0)+(ABS(sway)>>1);
-  if(c&&v<200)fb[v][112+x+sway]=c;
+ int base=144+(flash?6:0)+(ABS(sway)>>1);
+ for(unsigned i=0;i<sizeof gunRuns/3;i++){
+  const U *r=gunRuns[i];int y=r[0]+base;
+  if(y>=200)break;
+  jobs[n++]=(Job){0x1701,ADD(&fb[y][112+sway+r[1]]),ADD(A.gun[r[0]]),ADD(A.shade[0]),r[2]-r[1],r[1]<<16,0,65536,0};
+  if(n==128)flush();
  }
+ flush();
  if(flash)for(int i=0;i<42;i++){
   int w=1+((i*13+t)%9)*i/34;
   for(int j=-w;j<=w;j++)fb[106+i][160+j]=ABS(j)<w/2?255:79;
  }
  for(int j=-6;j<=6;j++)if(ABS(j)>2)fb[100+j][160]=fb[100][160+j]=target>=0?95:63;
- char str[]="SENTRIES  5";str[10]='0'+remain;
- label(9,7,remain?str:"GATE OPEN",remain?255:63);
- label(241,7,"TB / 01",79);
+ badge(5,5,remain,126);
+ badge(250,5,6,65);
  for(int i=-40;i<=40;i++){
   int a=(ang+i*2)&1023;
-  if(!(a&15))for(int h=0;h<(a%64?2:4);h++)fb[9+h][160+i]=12;
-  if(!a)label(156+i,14,"E",79);
+  if(!(a&15))for(int h=0;h<(a%64?3:6);h++)fb[8+h][187+i]=255;
+  if(!a)badge(180+i,15,9,15);
  }
- if(won){label(96,67,"CHANNEL SECURED",63);label(92,80,"START TO REPLAY",255);}
+ if(won){badge(96,64,7,128);badge(96,82,8,128);}
+ flush();
  CMD(PTS_INDEXED_FRAME,ADD(fb),ADD(A.pal),320,200);PTS_MMIO[0]=PTS_FLIP;
 }
 void pts_main(void){
@@ -214,10 +280,21 @@ void pts_main(void){
  CMD(PTS_READ_SECTORS,48,SECTORS,ADD(assets.bytes));
  while(PTS_MMIO[PTS_CD_BUSY])pts_wait_frame();
  CMD(PTS_DMA,0,ADD(A.sound),2,0,12288);CMD(PTS_CD_PLAY,2,0,1);
- build();int prev=PTS_MMIO[0];
+ build();int prev=PTS_MMIO[0],lastYaw=0,lastClicks=0;
  for(;;){
   t=PTS_MMIO[0];int dt=t-prev;prev=t;dt=MAX(1,MIN(dt,6));
   int p=PTS_SHARED(uint16_t,0);
+  // Mouse packets use unused multitap ports. Poll the cumulative position
+  // once per picture, preserving quick button presses even between frames.
+  int mouse=PTS_SHARED(uint16_t,2),clicks=PTS_SHARED(uint16_t,4);
+  int jumpTap=0;
+  if(clicks&0x800){
+   int yaw=(mouse&31)|((mouse>>1)&32)|((mouse>>2)&960);
+   ang=(ang+yaw-lastYaw)&1023;lastYaw=yaw;
+   if((clicks^lastClicks)&15)p|=1;
+   jumpTap=(clicks^lastClicks)&0x700;
+   lastClicks=clicks;
+  }
   lift=MIN(328,MAX(0,164+(SIN(t*3)>>4)));
   put(12,11,0,lift,5);
   if(!remain)gate=MIN(400,gate+dt*5);
@@ -230,7 +307,7 @@ void pts_main(void){
   if(pass(px,ny))py=ny;
   Cell here=world[py>>8][px>>8];
   int ground=floorAt(px,py);
-  if((p&256)&&!(old&256)&&z<=ground+2)vel=19;
+  if((jumpTap||((p&256)&&!(old&256)))&&z<=ground+2)vel=19;
   for(int j=0;j<dt;j++){z+=vel;vel--;
    if(here.lo&&ground==0&&z+170>=here.lo){z=here.lo-171;vel=0;}
    if(z<=ground){z=ground;vel=0;}}

@@ -1,10 +1,10 @@
 # TIDEBREAK  /  Offshore Division
 
-[Play online](https://imperishableneet.github.io/player-two-start-snes-cd/tidebreak.html) or open [Tidebreak.html](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.2.0/Tidebreak.html) offline and click Start + Audio. The same guest and stereo score are in Tidebreak.ptscd for the current Player Two Start SNES-CD.
+[Play online](https://imperishableneet.github.io/player-two-start-snes-cd/tidebreak.html) or open [Tidebreak.html](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.3.0/Tidebreak.html) offline and click Start + Audio. The same guest and stereo score are in Tidebreak.ptscd for the current Player Two Start SNES-CD.
 
 Destroy five hovering sentries and pass the eastern floodgate. The radar turns with you. Hold fire for slower aiming and vertical aim assist. The reticle turns red on lock. These are practice targets. They do not shoot back.
 
-W/S or up/down move. Left/right turn. A/D strafe. Space or X fires. E or C jumps. Enter after the exit replays. On a standard pad use the D-pad, shoulders, bottom face to fire and right face to jump.
+W/S or up/down move. Q/R or left/right turn. A/D strafe. F, Z or Ctrl fires. E or Space jumps. Click the view for mouse capture. Move horizontally to turn, left-click to fire, right-click to jump and press Esc to release. Enter after the exit replays. On a standard pad use the D-pad, shoulders, bottom face to fire and right face to jump.
 
 Try strafing left from the start until you line up with the gold stairs. Walk east to the top, turn right, cross the channel, turn left and ride the blue piston. Or take the water route under the crossing.
 

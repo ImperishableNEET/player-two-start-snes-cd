@@ -102,7 +102,18 @@ for a in [0,1]:
 d.ellipse((16,15,47,47),fill=18,outline=13,width=2)
 d.ellipse((20,19,43,42),fill=85,outline=42,width=3)
 d.ellipse((24,23,39,38),fill=95);B((26,29,37,32),255)
-add()
+def runs(rows):
+ result=[]
+ for y,row in enumerate(rows):
+  x=0
+  while x<len(row):
+   if not row[x]: x+=1;continue
+   start=x
+   while x<len(row) and row[x]: x+=1
+   result.append((y,start,x))
+ return result
+drone=runs(np.asarray(im).T)
+add(True)
 canvas(96,64)
 for x,y,w,h,c in [(32,1,32,58,17),(34,3,28,52,10),(38,5,20,45,23),(43,4,10,34,18),(46,6,4,26,63),(22,18,52,43,18),(25,20,46,35,8),(30,22,36,31,26),(34,25,28,22,18),(38,28,20,14,54)]:
  B((x,y,x+w-1,y+h-1),c)
@@ -118,10 +129,30 @@ for x in (12,70):
   L((x+j*4,46,x+j*4+2,55),27,2)
  B((x,59,x+12,60),47)
 for j in range(3):L((36,46+j*4,60,46+j*4),18,2)
-add()
-canvas(768,10)
-for i in range(96): text(i*8+4,4,chr(i+32),11,255)
-add()
+gun=runs(np.asarray(im))
+raw.extend(np.pad(np.asarray(im),((0,0),(0,32))).tobytes())
+# Bake contrasting instrument strips. All lettering is drawn on the guest.
+def lettering(x,y,word,color):
+ for i,ch in enumerate(word):
+  for j,bits in enumerate(bytes.fromhex(glyphs.get(ch,''))):
+   for k in range(5):
+    if bits&(16>>k):
+     u=x+i*8+k;v=y+j+(j//3)
+     B((u,v,u+1,v+(j in (2,5))),color)
+for i in range(10):
+ canvas(128,18,18)
+ color=63 if i in (0,7) else 79
+ B((0,0,2,17),color)
+ if 1<=i<=5:
+  lettering(8,4,'SENTRIES',255)
+  text(85,9,str(i),16,79)
+  for j in range(5):B((98+j*5,5,100+j*5,12),95 if j<i else 25)
+ elif i==0:lettering(8,4,'EAST GATE OPEN',63)
+ elif i==6:lettering(8,4,'TB / 01',79)
+ elif i==7:lettering(6,4,'CHANNEL SECURED',63)
+ elif i==8:lettering(6,4,'START TO REPLAY',255)
+ else:lettering(5,4,'E',79)
+ add()
 t=np.arange(4096)/16000
 rng=np.random.default_rng(32)
 for s in [np.sin(500*(1-np.exp(-t*16)))+.55*rng.normal(size=len(t)),rng.normal(size=len(t)),np.sin(2*np.pi*(260*t+870*t*t))]:
@@ -151,8 +182,24 @@ def score():
   for k,a in enumerate([0,7,12,12+m,19,12,7,m]):
    if b%4!=3 or k<5:note(b*4+k*.5,1,root+24+a+12*(b>=8),.13,0,.3+.4*(k%2))
  return (np.tanh(mix*1.6)*31000).astype('<i2').tobytes()
+with (D/'tables.h').open('a') as h:
+ # Q32 floors allow exact DDA steps by shifting and exact signed projections
+ # by taking the high word of a product with the strict upper reciprocal.
+ h.write('\nstatic const unsigned int reciprocal[8193]={0,0,'+','.join(str((1<<32)//i)+'u' for i in range(2,8193))+'};\n')
+ h.write('static const unsigned int texStep[1025]={0,'+','.join(str((64<<16)//i) for i in range(1,1025))+'};\n')
+ for name,items in [('droneRuns',drone),('gunRuns',gun)]:
+  h.write('\nstatic const unsigned char '+name+'[][3]={'+','.join('{%d,%d,%d}'%row for row in items)+'};\n')
 zig=os.environ.get('ZIG','zig')
-with tempfile.TemporaryDirectory() as tmp:code,_=build_r3000.build(zig,Path(tmp),D/'tide.c')
+import subprocess
+from schedule_mips import schedule_branch_slots
+with tempfile.TemporaryDirectory() as tmp:
+ asm=Path(tmp)/'tide.s'
+ flags=['-target','mipsel-freestanding-none','-mcpu=mips1+soft_float+noabicalls','-mabi=32','-msoft-float','-mno-abicalls','-G0','-fno-pic','-fno-pie','-ffreestanding','-fno-stack-protector','-mno-check-zero-division','-fwrapv','-mllvm','-disable-mips-delay-filler','-O2','-g0','-Wall','-Wextra']
+ subprocess.run([zig,'cc',*flags,'-I','sdk','-S',D/'tide.c','-o',asm],check=True)
+ scheduled,count=schedule_branch_slots(asm.read_text(encoding='utf8'))
+ asm.write_text(scheduled,encoding='utf8')
+ print('Scheduled branch slots',count)
+ code,_=build_r3000.build(zig,Path(tmp),asm)
 track=D/'score.pcm'
 track.write_bytes(score())
 disc=sdk.pack_disc('TIDEBREAK / Offshore Division',3638,code,bridge_rom.supervisor_rom(),raw,data_lba=48,audio_tracks=[track.read_bytes()])
@@ -162,9 +209,27 @@ html=html.replace('/*snes*/','/*\n'+'\n'.join(Path(f).read_text() for f in ['LIC
 for part in ['cpu','machine','cd-audio','r3000','r3000-bus','pts2-host','cartridge-ui','drive-ui','sample-voice','panel']:
  js=Path(part+'.js').read_text(encoding='utf8')
  if part=='panel':
-  js=js.replace('if(g.axes[1]<-.45)', 'if(g.axes[0]<-.42)p[i]|=64;if(g.axes[0]>.42)p[i]|=128;if(g.axes[1]<-.45)').replace('mount(decode(images[3]),ASSET_CHECK)','mount(decode(images[0]),0)').replace('Fly through 20 rings. Use any other port’s keys to join mid-flight. Gamepads work too.','Destroy five sentries. Pass the red gate in the east.').replace('window.onkeydown=e=>{',"""const alias={KeyW:'ArrowUp',KeyS:'ArrowDown',Space:'KeyX',KeyE:'KeyC'};
+  js=js.replace('if(g.axes[1]<-.45)', 'if(g.axes[0]<-.42)p[i]|=64;if(g.axes[0]>.42)p[i]|=128;if(g.axes[1]<-.45)').replace('mount(decode(images[3]),ASSET_CHECK)','mount(decode(images[0]),0)').replace('Fly through 20 rings. Use any other port’s keys to join mid-flight. Gamepads work too.','Destroy five sentries. Pass the red gate in the east.')
+  js=js.replace(' return p\n}', ' return mousePad(p)\n}').replace('function pause(v){','function pause(v){if(v)releaseMouse();').replace('const version=++mountVersion;', 'resetMouse();const version=++mountVersion;')
+  js=js.replace('wireDrive();',(D/'mouse.js').read_text(encoding='utf8')+'\nwireDrive();')
+  start=js.index('window.onkeydown=e=>{')
+  end=js.index('document.onvisibilitychange=',start)
+  js=js[:start]+'''const bindings={KeyW:'ArrowUp',KeyS:'ArrowDown',KeyQ:'ArrowLeft',KeyR:'ArrowRight',KeyF:'KeyX',KeyZ:'KeyX',ControlLeft:'KeyX',ControlRight:'KeyX',KeyE:'KeyC',Space:'KeyC'};
+const held=new Map();
 window.onkeydown=e=>{
- if(alias[e.code]){e.preventDefault();unlock();keys.add(alias[e.code]);return}""").replace('keys.delete(e.code)','keys.delete(alias[e.code]||e.code)')
+ if(e.code==='KeyX'||e.metaKey||e.altKey||e.target.tagName==='INPUT')return;
+ const k=bindings[e.code]||e.code;
+ if(!map[0].includes(k))return;
+ e.preventDefault();
+ held.set(e.code,k);keys.add(k);
+ if(!e.repeat){if(k==='Enter')start();else unlock()}
+};
+window.onkeyup=e=>{
+ const k=held.get(e.code);held.delete(e.code);
+ if(k&&![...held.values()].includes(k))keys.delete(k);
+};
+window.onblur=()=>{held.clear();keys.clear()};
+'''+js[end:]
  html=html.replace('/*'+part+'*/',js)
 html=html.replace('/*images*/',json.dumps([base64.b64encode(disc).decode()]))
 html=html[:html.index('<main>')]+(D/'face.html').read_text(encoding='utf8').replace('id="hidden">','id="hidden">'+html[html.index('<aside>'):html.index('</aside>')].replace('id="start"','').replace('id="help"','').replace('id="reset"','').replace('id="full"','').replace('id="pause"','').replace('id="sound"','')+'</aside>')+html[html.index('<script>'):]
