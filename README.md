@@ -83,4 +83,4 @@ The emulator and original standalone tools retain the [MIT notice](LICENSE-N32).
 
 ## Related projects
 
-[Ultra Nintendo](https://imperishableneet.github.io/player-two-start-ultra-nintendo/) · [Field Station 32 (N32)](https://imperishableneet.github.io/field-station-32/) · [Theseus Field Copy](https://imperishableneet.github.io/theseus-field-copy/)
+[Nintendo Playstation](https://imperishableneet.github.io/player-two-start-nintendo-playstation/) · [Compatibility lab](https://imperishableneet.github.io/player-two-start-nintendo-playstation/Compatibility/Report.html) · [Ultra Nintendo](https://imperishableneet.github.io/player-two-start-ultra-nintendo/) · [Field Station 32 (N32)](https://imperishableneet.github.io/field-station-32/) · [Theseus Field Copy](https://imperishableneet.github.io/theseus-field-copy/)
