@@ -79,3 +79,8 @@ The first build generates the emulator shell and original demo discs. The second
 ## Licences
 
 The emulator and original standalone tools retain the [MIT notice](LICENSE-N32). The Doom port, corresponding engine source and discs containing that engine are distributed under [GPL-2.0](https://github.com/ImperishableNEET/snes-cd-doom/blob/940f0800f3ee8cc77d3745d9ea3e9659771b5098/COPYING). [Freedoom's licence](https://github.com/ImperishableNEET/snes-cd-doom/blob/940f0800f3ee8cc77d3745d9ea3e9659771b5098/vendor/freedoom/COPYING.txt) and credit files accompany its assets, scores and FM render. The independent SNES cartridge runtime uses the unchanged Snes9x WASM build under its [noncommercial redistribution licence](snes-vendor/LICENSE). See [the core provenance and notices](snes-vendor/README.md) and [the manifest](MANIFEST.md).
+
+
+## Related projects
+
+[Ultra Nintendo](https://imperishableneet.github.io/player-two-start-ultra-nintendo/) · [Field Station 32 (N32)](https://imperishableneet.github.io/field-station-32/) · [Theseus Field Copy](https://imperishableneet.github.io/theseus-field-copy/)
