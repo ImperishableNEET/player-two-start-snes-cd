@@ -1,0 +1,38 @@
+<style>
+body{background:#080f23;color:#e1f8fb;font-family:system-ui,sans-serif}
+main{max-width:820px;padding:2vh 12px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #31526c;margin-bottom:12px}
+h1{font-size:clamp(28px,6vw,60px);margin:0 0 6px;color:#a6f1e2;letter-spacing:-.035em}
+header small{color:#e6ba85}
+#screen{padding:0;border:1px solid #31526c;background:#050c15}
+canvas{display:block;width:100%;height:auto;aspect-ratio:4/3;image-rendering:pixelated}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+nav button,#start{width:auto;flex:1;margin:0;color:#def8ee;background:#182d44;border:1px solid #38596e;padding:10px}
+#start{background:#b0efe0;color:#111e33}
+p,footer{font-size:14px;line-height:1.5;color:#c1d8eb}
+</style>
+<main>
+<header><h1>Crystal Sea</h1><small>SNES-CD</small></header>
+<div id="screen"><canvas height="224"></canvas><div id="msg">Reading disc…</div></div>
+<nav><button id="start">Start + audio</button><button id="pause">Pause</button><button id="reset">Reset</button><button id="sound">Sound</button><button id="section">Switch reef / dome</button><button id="full">Fullscreen</button></nav>
+<section class="pad"><div><button data-pad="16">▲</button><button data-pad="64">◀</button><button data-pad="128">▶</button><button data-pad="32">▼</button></div>
+<button data-pad="4">Select</button><button onclick="menu()">Start</button>
+<div><button data-pad="512">X</button><button data-pad="2">Y</button><button data-pad="256">A</button><button data-pad="1">B</button></div></section>
+<p><b>A D / ← →</b> Move　 <b>Z / Space</b> Tap to swim or jump　 <b>X / Shift</b> Run or swim faster<br>
+<b>Enter</b> Pause or replay after winning　 <b>Backspace</b> Retry from flag</p>
+<p>Tap jump repeatedly to rise. Up strengthens a stroke, Down shortens it. Find three lenses to open the dome. Seven pink crystals reveal the secret finish. Hold Down to drop through pink ledges. Land on a bubble for a rebound. Hold Jump for extra height. On a pad, B/A jump and Y/X run.</p>
+<style>
+.pad{display:flex;align-items:center;justify-content:space-evenly;background:#20243b;border-radius:58px;padding:6px;touch-action:none;user-select:none}
+.pad div{display:grid;grid-template-columns:repeat(3,32px);grid-template-rows:repeat(3,32px)}
+.pad button{touch-action:none;margin:0;background:#404563;color:white;font:bold 13px system-ui;border:0;padding:0 4px;height:32px;border-radius:12px}
+.pad div button:first-child{grid-column:2}.pad div button:nth-child(2){grid-area:2/1}.pad div button:nth-child(3){grid-area:2/3}.pad div button:last-child{grid-area:3/2}
+.pad div:last-child button{border-radius:50%;background:#6453ad}.pad div:last-child button:nth-child(-n+2){background:#b5abdd;color:#251f40}
+.pad button:active{background:#e69e69}
+@media(pointer:fine){.pad{display:none}}
+@media(min-width:700px){main{max-width:min(90vh,820px)}}
+</style>
+<footer><span id="help"></span> <span id="meter"></span></footer>
+<div hidden id="hidden"></div>
+</main>
+
+

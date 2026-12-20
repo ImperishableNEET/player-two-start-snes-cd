@@ -6,7 +6,17 @@ A noncommercial emulator and SDK for the fictional SNES-CD imagined by RySenkari
 
 The authors also posted a [collected edition of Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start.381232/).
 
-[**What changed in v0.3.0**](CHANGELOG.md) · [Downloads and checksums](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.3.0)
+[**What changed in v0.4.0**](CHANGELOG.md) · [Downloads and checksums](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/tag/v0.4.0)
+
+## Crystal Sea · Spring Tide
+
+[**Play in your browser**](https://imperishableneet.github.io/player-two-start-snes-cd/crystal-sea.html) · [Secret-route video](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.4.0/Crystal-Sea-Spring-Tide-Full-Secret.mp4) · [Disc](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.4.0/Crystal-Sea.ptscd) · [Offline player](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.4.0/Crystal-Sea.html) · [Source and sprite sheets](crystal-sea/)
+
+[![A bubble catches a missed jump in Dynamo Hall](docs/crystal-sea.gif)](https://imperishableneet.github.io/player-two-start-snes-cd/crystal-sea.html)
+
+Swim through the reef, recover three lenses and climb the glass dome. Land on a bubble and hold Jump to rebound onto the pink walkways. Seven hidden crystals light the secret beacon.
+
+The R3000 draws a 320 × 200 indexed picture for 320 × 224 output. Two CD tracks accompany the reef and dome. The [recorded routes](crystal-sea/AUDIT.md) averaged 57.1 and 55.7 FPS under Contract v1.
 
 ## Tidebreak · Offshore Division
 

@@ -1,3 +1,37 @@
+## v0.4.0 Crystal Sea additions
+
+Original game, build tools, source art, measurements and replays
+
+- crystal-sea/sprites/critters.png
+- crystal-sea/sprites/lens.png
+- crystal-sea/sprites/swimmer.png
+- crystal-sea/build.py
+- crystal-sea/controls.js
+- crystal-sea/face.html
+- crystal-sea/level.py
+- crystal-sea/scenery.py
+- crystal-sea/README.md
+- crystal-sea/SWIMMING.md
+- crystal-sea/RUNNING-JUMPING.md
+- crystal-sea/RUNNING-JUMP-AIR.md
+- crystal-sea/rebuild.cmd
+- crystal-sea/record.py
+- crystal-sea/route.js
+- crystal-sea/route.json
+- crystal-sea/upper.js
+- crystal-sea/upper.json
+- crystal-sea/sea.c
+- crystal-sea/test.py
+- crystal-sea/test_upper.py
+- crystal-sea/benchmark.py
+- crystal-sea/test_player.py
+- crystal-sea/AUDIT.md
+- crystal-sea/test_flow.py
+- crystal-sea/spring_clip.py
+- crystal-sea/record_secret.py
+
+Gameplay preview in docs/crystal-sea.gif. Pages serves crystal-sea.html. Release files include Crystal-Sea-source.zip, Crystal-Sea-Spring-Tide-Full-Secret.mp4, Crystal-Sea.html, Crystal-Sea.ptscd, SHA256SUMS.txt. The distribution excludes local cartridge images, cartridge captures and private reference tooling.
+
 # Release manifest
 
 ## Repository split after v0.3.0

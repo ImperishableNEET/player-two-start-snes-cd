@@ -1,3 +1,16 @@
+# v0.4.0 · Crystal Sea — Spring Tide
+
+[Play Crystal Sea](https://imperishableneet.github.io/player-two-start-snes-cd/crystal-sea.html) · [Watch the full secret route](https://github.com/ImperishableNEET/player-two-start-snes-cd/releases/download/v0.4.0/Crystal-Sea-Spring-Tide-Full-Secret.mp4)
+
+Collect three lenses underwater and reach the beacon above the dome. At 1:16 in the video, a Spring Tide bubble catches a missed jump. Hold Jump on contact to reach the upper path.
+
+- Open Crystal-Sea.html offline or mount Crystal-Sea.ptscd in the emulator.
+- Use the D-pad or arrows to move, B or Z to jump and Y or X to run. Tap Jump repeatedly to swim.
+- The source archive includes editable sprite sheets, the guest, original art and music generators, movement studies and replay tools. Extract it into the v0.4.0 console checkout.
+- The renderer went from roughly 28 to 57 FPS through sprite clipping and faster terrain, panorama and HUD copies. The finished routes average 57.1 and 55.7 emulated FPS.
+
+The browser bundle includes the Snes9x runtime under its noncommercial licence. See LICENSES.md for distribution notices.
+
 # After v0.3.0 · Doom repository split
 
 [SNES-CD Doom](https://github.com/ImperishableNEET/snes-cd-doom) now owns the guest, renderer, disc builder, public Freedoom content and replay fixtures. The console pins the port at its original path so the hardware tests continue to use the same files. Run **git submodule update --init --recursive** after pulling. The move changes source distribution only. Hardware, timings and Contract v1 remain unchanged.
